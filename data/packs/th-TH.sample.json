@@ -1,0 +1,1632 @@
+{
+  "lang": "th-TH",
+  "name": "Thai (Romanized-First Sample)",
+  "shortName": "Thai",
+  "ttsLang": "th-TH",
+  "showNativeScriptByDefault": false,
+  "nativeScriptLabel": "Thai Script",
+  "isSample": true,
+  "toneColors": {
+    "0": "#64748B",
+    "1": "#16805B",
+    "2": "#2563EB",
+    "3": "#C97A10",
+    "4": "#D9383A"
+  },
+  "toneLegend": [
+    {
+      "tone": 0,
+      "label": "Mid",
+      "example": "khaa"
+    },
+    {
+      "tone": 1,
+      "label": "Low",
+      "example": "khàa"
+    },
+    {
+      "tone": 2,
+      "label": "Falling",
+      "example": "khâa"
+    },
+    {
+      "tone": 3,
+      "label": "High",
+      "example": "kháa"
+    },
+    {
+      "tone": 4,
+      "label": "Rising",
+      "example": "khǎa"
+    }
+  ],
+  "chapters": {
+    "ch1_hellos": {
+      "title": "First Hellos & Small Talk",
+      "subtitle": "Greetings, how you are, and polite replies",
+      "patternHint": "Sawàtdii · Sàbaai dii · Mâi pen rai"
+    }
+  },
+  "scenes": {
+    "ch1_s1": {
+      "title": "Morning Coffee Counter",
+      "setting": "Corner Cafe",
+      "partnerName": "Ploy",
+      "partnerRole": "Barista",
+      "context": "Ploy greets you as you step up to the counter."
+    },
+    "ch1_s2": {
+      "title": "Bump in the Park",
+      "setting": "Morning Park",
+      "partnerName": "Auntie Malee",
+      "partnerRole": "Neighbor",
+      "context": "You bump into Auntie Malee while she walks her dog."
+    },
+    "ch1_s3": {
+      "title": "First Day of Class",
+      "setting": "Language School",
+      "partnerName": "Nok",
+      "partnerRole": "Classmate",
+      "context": "Nok sits next to you and introduces themself."
+    },
+    "ch1_s4": {
+      "title": "Snack Stall Small Talk",
+      "setting": "Night Market",
+      "partnerName": "Yuki",
+      "partnerRole": "Fellow Traveler",
+      "context": "A traveler in line next to you starts chatting."
+    }
+  },
+  "mistakeTags": {
+    "greeting_reply": {
+      "label": "Answering sàbaai dii mǎi?",
+      "tip": "sàbaai dii, láew khun lâ?"
+    },
+    "xiexie": {
+      "label": "Khòop khun (thank you)",
+      "tip": "low tone on khòop"
+    },
+    "bu_keqi": {
+      "label": "Bú kèqi (you're welcome)",
+      "tip": ""
+    },
+    "duibuqi": {
+      "label": "Khǒo thôot (sorry)",
+      "tip": "rising, then falling"
+    },
+    "bu_tai_hao": {
+      "label": "Mâi khôi sàbaai",
+      "tip": "not too well"
+    },
+    "mei_guanxi": {
+      "label": "Mâi pen rai (it is okay)",
+      "tip": "answers sorry"
+    },
+    "jiao_name": {
+      "label": "Chûu ... (my name is)",
+      "tip": "chûu + name"
+    },
+    "nationality": {
+      "label": "Měiguó rén / Zhōngguó rén / Rìběn rén",
+      "tip": ""
+    },
+    "goodbye": {
+      "label": "Goodbyes",
+      "tip": "laa gòn · jer gan"
+    }
+  },
+  "lexicon": {
+    "sawatdii": {
+      "display": "sàwàtdii",
+      "native": "สวัสดี",
+      "ttsText": "สวัสดี",
+      "english": "hello",
+      "hook": "sah-waht-dee",
+      "syllables": [
+        {
+          "s": "sà",
+          "t": 1
+        },
+        {
+          "s": "wàt",
+          "t": 1
+        },
+        {
+          "s": "dii",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "kha": {
+      "display": "khâ",
+      "native": "ค่ะ",
+      "ttsText": "ค่ะ",
+      "english": "(polite ending, female speaker)",
+      "hook": "kah (falling)",
+      "syllables": [
+        {
+          "s": "khâ",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "kha_q": {
+      "display": "khá",
+      "native": "คะ",
+      "ttsText": "คะ",
+      "english": "(polite question ending, female speaker)",
+      "hook": "kah (high)",
+      "syllables": [
+        {
+          "s": "khá",
+          "t": 3
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "sabaai_dii": {
+      "display": "sàbaai dii",
+      "native": "สบายดี",
+      "ttsText": "สบายดี",
+      "english": "well / fine",
+      "hook": "sah-bye dee",
+      "syllables": [
+        {
+          "s": "sà",
+          "t": 1
+        },
+        {
+          "s": "baai",
+          "t": 0
+        },
+        {
+          "s": "dii",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "sabaai": {
+      "display": "sàbaai",
+      "native": "สบาย",
+      "ttsText": "สบาย",
+      "english": "comfortable / well",
+      "hook": "sah-bye",
+      "syllables": [
+        {
+          "s": "sà",
+          "t": 1
+        },
+        {
+          "s": "baai",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "mai_q": {
+      "display": "mǎi",
+      "native": "ไหม",
+      "ttsText": "ไหม",
+      "english": "(yes/no question particle)",
+      "hook": "my (rising)",
+      "syllables": [
+        {
+          "s": "mǎi",
+          "t": 4
+        }
+      ],
+      "photoId": null,
+      "watchOut": "mǎi (rising) asks a question; mâi (falling) means not."
+    },
+    "laew": {
+      "display": "láew",
+      "native": "แล้ว",
+      "ttsText": "แล้ว",
+      "english": "and / then",
+      "hook": "laow",
+      "syllables": [
+        {
+          "s": "láew",
+          "t": 3
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "khun": {
+      "display": "khun",
+      "native": "คุณ",
+      "ttsText": "คุณ",
+      "english": "you",
+      "hook": "koon",
+      "syllables": [
+        {
+          "s": "khun",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "la": {
+      "display": "lâ",
+      "native": "ล่ะ",
+      "ttsText": "ล่ะ",
+      "english": "(and ...? particle)",
+      "hook": "lah (falling)",
+      "syllables": [
+        {
+          "s": "lâ",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": "láew khun lâ? = \"And you?\""
+    },
+    "mai_pen_rai": {
+      "display": "mâi pen rai",
+      "native": "ไม่เป็นไร",
+      "ttsText": "ไม่เป็นไร",
+      "english": "you're welcome / no worries",
+      "hook": "my pen rye",
+      "syllables": [
+        {
+          "s": "mâi",
+          "t": 2
+        },
+        {
+          "s": "pen",
+          "t": 0
+        },
+        {
+          "s": "rai",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": "mâi pen rai answers both thanks and sorry."
+    },
+    "khoo_thoot": {
+      "display": "khǒo thôot",
+      "native": "ขอโทษ",
+      "ttsText": "ขอโทษ",
+      "english": "sorry",
+      "hook": "kor toht",
+      "syllables": [
+        {
+          "s": "khǒo",
+          "t": 4
+        },
+        {
+          "s": "thôot",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "laa_gon": {
+      "display": "laa gòn",
+      "native": "ลาก่อน",
+      "ttsText": "ลาก่อน",
+      "english": "goodbye",
+      "hook": "lah gorn",
+      "syllables": [
+        {
+          "s": "laa",
+          "t": 0
+        },
+        {
+          "s": "gòn",
+          "t": 1
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "maak": {
+      "display": "mâak",
+      "native": "มาก",
+      "ttsText": "มาก",
+      "english": "very",
+      "hook": "mahk",
+      "syllables": [
+        {
+          "s": "mâak",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "nii": {
+      "display": "nîi",
+      "native": "นี่",
+      "ttsText": "นี่",
+      "english": "this (here)",
+      "hook": "nee (falling)",
+      "syllables": [
+        {
+          "s": "nîi",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "gaafae": {
+      "display": "gaafae",
+      "native": "กาแฟ",
+      "ttsText": "กาแฟ",
+      "english": "coffee",
+      "hook": "gah-fair",
+      "syllables": [
+        {
+          "s": "gaa",
+          "t": 0
+        },
+        {
+          "s": "fae",
+          "t": 0
+        }
+      ],
+      "photoId": "coffee",
+      "watchOut": null
+    },
+    "khong": {
+      "display": "khǒng",
+      "native": "ของ",
+      "ttsText": "ของ",
+      "english": "of / belonging to",
+      "hook": "kong (rising)",
+      "syllables": [
+        {
+          "s": "khǒng",
+          "t": 4
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "khop": {
+      "display": "khòop",
+      "native": "ขอบ",
+      "ttsText": "ขอบ",
+      "english": "thank (in khòop khun)",
+      "hook": "kop (low)",
+      "syllables": [
+        {
+          "s": "khòop",
+          "t": 1
+        }
+      ],
+      "photoId": null,
+      "watchOut": "khòop khun = thank you."
+    },
+    "phrung_nii": {
+      "display": "phrûng níi",
+      "native": "พรุ่งนี้",
+      "ttsText": "พรุ่งนี้",
+      "english": "tomorrow",
+      "hook": "proong nee",
+      "syllables": [
+        {
+          "s": "phrûng",
+          "t": 2
+        },
+        {
+          "s": "níi",
+          "t": 3
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "jer_gan": {
+      "display": "jer gan",
+      "native": "เจอกัน",
+      "ttsText": "เจอกัน",
+      "english": "see each other",
+      "hook": "jur gahn",
+      "syllables": [
+        {
+          "s": "jer",
+          "t": 0
+        },
+        {
+          "s": "gan",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "oo": {
+      "display": "ôo",
+      "native": "โอ้",
+      "ttsText": "โอ้",
+      "english": "oh!",
+      "hook": "oh",
+      "syllables": [
+        {
+          "s": "ôo",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "mai_khoi": {
+      "display": "mâi khôi",
+      "native": "ไม่ค่อย",
+      "ttsText": "ไม่ค่อย",
+      "english": "not very",
+      "hook": "my koy",
+      "syllables": [
+        {
+          "s": "mâi",
+          "t": 2
+        },
+        {
+          "s": "khôi",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "yang": {
+      "display": "yang",
+      "native": "ยัง",
+      "ttsText": "ยัง",
+      "english": "still",
+      "hook": "yahng",
+      "syllables": [
+        {
+          "s": "yang",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "maa_dog": {
+      "display": "mǎa",
+      "native": "หมา",
+      "ttsText": "หมา",
+      "english": "dog",
+      "hook": "mah (rising)",
+      "syllables": [
+        {
+          "s": "mǎa",
+          "t": 4
+        }
+      ],
+      "photoId": "dog",
+      "watchOut": null
+    },
+    "chan": {
+      "display": "chǎn",
+      "native": "ฉัน",
+      "ttsText": "ฉัน",
+      "english": "I / me",
+      "hook": "chahn",
+      "syllables": [
+        {
+          "s": "chǎn",
+          "t": 4
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "naa_rak": {
+      "display": "nâa rák",
+      "native": "น่ารัก",
+      "ttsText": "น่ารัก",
+      "english": "cute",
+      "hook": "nah rahk",
+      "syllables": [
+        {
+          "s": "nâa",
+          "t": 2
+        },
+        {
+          "s": "rák",
+          "t": 3
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "chuu": {
+      "display": "chûu",
+      "native": "ชื่อ",
+      "ttsText": "ชื่อ",
+      "english": "to be named / name",
+      "hook": "chuu (falling)",
+      "syllables": [
+        {
+          "s": "chûu",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "arai": {
+      "display": "àrai",
+      "native": "อะไร",
+      "ttsText": "อะไร",
+      "english": "what",
+      "hook": "ah-rye",
+      "syllables": [
+        {
+          "s": "à",
+          "t": 1
+        },
+        {
+          "s": "rai",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "nok": {
+      "display": "Nók",
+      "native": "นก",
+      "ttsText": "นก",
+      "english": "Nok (a name)",
+      "hook": "nohk",
+      "syllables": [
+        {
+          "s": "Nók",
+          "t": 3
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "sam": {
+      "display": "Roochí",
+      "native": "โรชิ",
+      "ttsText": "โรชิ",
+      "english": "Sam (your name)",
+      "hook": "roh-chee",
+      "syllables": [
+        {
+          "s": "Roo",
+          "t": 0
+        },
+        {
+          "s": "chí",
+          "t": 3
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "chawp": {
+      "display": "châwp",
+      "native": "ชอบ",
+      "ttsText": "ชอบ",
+      "english": "like",
+      "hook": "chop",
+      "syllables": [
+        {
+          "s": "châwp",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "ao": {
+      "display": "ao",
+      "native": "เอา",
+      "ttsText": "เอา",
+      "english": "want / take",
+      "hook": "ow",
+      "syllables": [
+        {
+          "s": "ao",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "bpen": {
+      "display": "bpen",
+      "native": "เป็น",
+      "ttsText": "เป็น",
+      "english": "to be",
+      "hook": "bpen",
+      "syllables": [
+        {
+          "s": "bpen",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "khon": {
+      "display": "khon",
+      "native": "คน",
+      "ttsText": "คน",
+      "english": "person",
+      "hook": "kon",
+      "syllables": [
+        {
+          "s": "khon",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "thai": {
+      "display": "Thai",
+      "native": "ไทย",
+      "ttsText": "ไทย",
+      "english": "Thai",
+      "hook": "tie",
+      "syllables": [
+        {
+          "s": "Thai",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "amerigan": {
+      "display": "Àmeerígan",
+      "native": "อเมริกัน",
+      "ttsText": "อเมริกัน",
+      "english": "American",
+      "hook": "ah-meh-ree-gahn",
+      "syllables": [
+        {
+          "s": "À",
+          "t": 1
+        },
+        {
+          "s": "mee",
+          "t": 0
+        },
+        {
+          "s": "rí",
+          "t": 3
+        },
+        {
+          "s": "gan",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "yiipun": {
+      "display": "Yîipùn",
+      "native": "ญี่ปุ่น",
+      "ttsText": "ญี่ปุ่น",
+      "english": "Japanese",
+      "hook": "yee-poon",
+      "syllables": [
+        {
+          "s": "Yîi",
+          "t": 2
+        },
+        {
+          "s": "pùn",
+          "t": 1
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "chai": {
+      "display": "châi",
+      "native": "ใช่",
+      "ttsText": "ใช่",
+      "english": "yes / correct",
+      "hook": "chai",
+      "syllables": [
+        {
+          "s": "châi",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "mai_chai": {
+      "display": "mâi châi",
+      "native": "ไม่ใช่",
+      "ttsText": "ไม่ใช่",
+      "english": "no / not so",
+      "hook": "my chai",
+      "syllables": [
+        {
+          "s": "mâi",
+          "t": 2
+        },
+        {
+          "s": "châi",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "samrap": {
+      "display": "sǎmràp",
+      "native": "สำหรับ",
+      "ttsText": "สำหรับ",
+      "english": "for",
+      "hook": "sahm-rahp",
+      "syllables": [
+        {
+          "s": "sǎm",
+          "t": 4
+        },
+        {
+          "s": "ràp",
+          "t": 1
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "naam": {
+      "display": "náam",
+      "native": "น้ำ",
+      "ttsText": "น้ำ",
+      "english": "water",
+      "hook": "nahm",
+      "syllables": [
+        {
+          "s": "náam",
+          "t": 3
+        }
+      ],
+      "photoId": "water",
+      "watchOut": null
+    },
+    "yin_dii": {
+      "display": "yin dii",
+      "native": "ยินดี",
+      "ttsText": "ยินดี",
+      "english": "glad",
+      "hook": "yin dee",
+      "syllables": [
+        {
+          "s": "yin",
+          "t": 0
+        },
+        {
+          "s": "dii",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "thii": {
+      "display": "thîi",
+      "native": "ที่",
+      "ttsText": "ที่",
+      "english": "that / to",
+      "hook": "tee",
+      "syllables": [
+        {
+          "s": "thîi",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "dai": {
+      "display": "dâi",
+      "native": "ได้",
+      "ttsText": "ได้",
+      "english": "get to / can",
+      "hook": "dye",
+      "syllables": [
+        {
+          "s": "dâi",
+          "t": 2
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "ruu_jak": {
+      "display": "rúu jàk",
+      "native": "รู้จัก",
+      "ttsText": "รู้จัก",
+      "english": "know / meet",
+      "hook": "roo jahk",
+      "syllables": [
+        {
+          "s": "rúu",
+          "t": 3
+        },
+        {
+          "s": "jàk",
+          "t": 1
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "muan_gan": {
+      "display": "mʉ̌an gan",
+      "native": "เหมือนกัน",
+      "ttsText": "เหมือนกัน",
+      "english": "likewise / same here",
+      "hook": "muan gahn",
+      "syllables": [
+        {
+          "s": "mʉ̌an",
+          "t": 4
+        },
+        {
+          "s": "gan",
+          "t": 0
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    }
+  },
+  "turns": {
+    "ch1_s1_t1": {
+      "partnerLine": {
+        "display": "Sàwàtdii khâ! Sàbaai dii mǎi khá?",
+        "native": "สวัสดีค่ะ สบายดีไหมคะ",
+        "ttsText": "สวัสดีค่ะ สบายดีไหมคะ",
+        "english": "Hello! How are you?",
+        "tokens": [
+          "sawatdii",
+          "kha",
+          "sabaai_dii",
+          "mai_q",
+          "kha_q"
+        ]
+      },
+      "promptEnglish": "Tell Ploy you are doing well and ask how they are.",
+      "targetLine": {
+        "display": "Sàbaai dii, láew khun lâ?",
+        "native": "สบายดี แล้วคุณล่ะ",
+        "ttsText": "สบายดี แล้วคุณล่ะ",
+        "english": "I'm well, and you?",
+        "tokens": [
+          "sabaai_dii",
+          "laew",
+          "khun",
+          "la"
+        ],
+        "coaching": "láew khun lâ? bounces the question back."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Sàbaai dii, láew khun lâ?",
+          "native": "สบายดี แล้วคุณล่ะ",
+          "ttsText": "สบายดี แล้วคุณล่ะ",
+          "english": "I'm well, and you?",
+          "tokens": [
+            "sabaai_dii",
+            "laew",
+            "khun",
+            "la"
+          ]
+        },
+        "opt_b": {
+          "display": "Mâi pen rai.",
+          "native": "ไม่เป็นไร",
+          "ttsText": "ไม่เป็นไร",
+          "english": "No worries.",
+          "tokens": [
+            "mai_pen_rai"
+          ]
+        },
+        "opt_c": {
+          "display": "Khǒo thôot.",
+          "native": "ขอโทษ",
+          "ttsText": "ขอโทษ",
+          "english": "Sorry.",
+          "tokens": [
+            "khoo_thoot"
+          ]
+        },
+        "opt_d": {
+          "display": "Laa gòn.",
+          "native": "ลาก่อน",
+          "ttsText": "ลาก่อน",
+          "english": "Goodbye.",
+          "tokens": [
+            "laa_gon"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch1_s1_t2": {
+      "partnerLine": {
+        "display": "Sàbaai dii mâak! Nîi gaafae khǒng khun.",
+        "native": "สบายดีมาก นี่กาแฟของคุณ",
+        "ttsText": "สบายดีมาก นี่กาแฟของคุณ",
+        "english": "I'm great! Here's your coffee.",
+        "tokens": [
+          "sabaai_dii",
+          "maak",
+          "nii",
+          "gaafae",
+          "khong",
+          "khun"
+        ]
+      },
+      "promptEnglish": "Thank Ploy for the coffee.",
+      "targetLine": {
+        "display": "Khòop khun!",
+        "native": "ขอบคุณ",
+        "ttsText": "ขอบคุณ",
+        "english": "Thank you!",
+        "tokens": [
+          "khop",
+          "khun"
+        ],
+        "coaching": "khòop khun: low tone on khòop."
+      },
+      "gapTemplate": {
+        "before": "",
+        "after": " khun!",
+        "nativeBefore": "",
+        "nativeAfter": "คุณ",
+        "beforeTokens": [],
+        "afterTokens": [
+          "khun"
+        ]
+      },
+      "options": {
+        "opt_a": {
+          "display": "Khòop",
+          "native": "ขอบ",
+          "ttsText": "ขอบ",
+          "english": "thank",
+          "tokens": [
+            "khop"
+          ]
+        },
+        "opt_b": {
+          "display": "Mâi pen rai",
+          "native": "ไม่เป็นไร",
+          "ttsText": "ไม่เป็นไร",
+          "english": "no worries",
+          "tokens": [
+            "mai_pen_rai"
+          ]
+        },
+        "opt_c": {
+          "display": "Khǒo thôot",
+          "native": "ขอโทษ",
+          "ttsText": "ขอโทษ",
+          "english": "sorry",
+          "tokens": [
+            "khoo_thoot"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch1_s1_t3": {
+      "partnerLine": {
+        "display": "Khòop khun khâ! Phrûng níi jer gan!",
+        "native": "ขอบคุณค่ะ พรุ่งนี้เจอกัน",
+        "ttsText": "ขอบคุณค่ะ พรุ่งนี้เจอกัน",
+        "english": "Thanks! See you tomorrow!",
+        "tokens": [
+          "khop",
+          "khun",
+          "kha",
+          "phrung_nii",
+          "jer_gan"
+        ]
+      },
+      "promptEnglish": "You held the door for Ploy. Reply to the thanks: You're welcome! See you tomorrow!",
+      "targetLine": {
+        "display": "Mâi pen rai! Phrûng níi jer gan!",
+        "native": "ไม่เป็นไร พรุ่งนี้เจอกัน",
+        "ttsText": "ไม่เป็นไร พรุ่งนี้เจอกัน",
+        "english": "You're welcome! See you tomorrow!",
+        "tokens": [
+          "mai_pen_rai",
+          "phrung_nii",
+          "jer_gan"
+        ],
+        "coaching": "mâi pen rai answers thanks and apologies alike."
+      },
+      "gapTemplate": null,
+      "options": null,
+      "chunks": {
+        "c1": {
+          "display": "mâi pen rai",
+          "native": "ไม่เป็นไร",
+          "ttsText": "ไม่เป็นไร",
+          "english": "you're welcome / no worries",
+          "tokens": [
+            "mai_pen_rai"
+          ]
+        },
+        "c2": {
+          "display": "phrûng níi",
+          "native": "พรุ่งนี้",
+          "ttsText": "พรุ่งนี้",
+          "english": "tomorrow",
+          "tokens": [
+            "phrung_nii"
+          ]
+        },
+        "c3": {
+          "display": "jer gan",
+          "native": "เจอกัน",
+          "ttsText": "เจอกัน",
+          "english": "see each other",
+          "tokens": [
+            "jer_gan"
+          ]
+        }
+      }
+    },
+    "ch1_s2_t1": {
+      "partnerLine": {
+        "display": "Ôo!",
+        "native": "โอ้",
+        "ttsText": "โอ้",
+        "english": "Oh!",
+        "tokens": [
+          "oo"
+        ]
+      },
+      "promptEnglish": "You bumped into Auntie Malee. Apologize.",
+      "targetLine": {
+        "display": "Khǒo thôot!",
+        "native": "ขอโทษ",
+        "ttsText": "ขอโทษ",
+        "english": "Sorry!",
+        "tokens": [
+          "khoo_thoot"
+        ],
+        "coaching": "khǒo thôot: rising, then falling."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Khǒo thôot!",
+          "native": "ขอโทษ",
+          "ttsText": "ขอโทษ",
+          "english": "Sorry!",
+          "tokens": [
+            "khoo_thoot"
+          ]
+        },
+        "opt_b": {
+          "display": "Mâi pen rai!",
+          "native": "ไม่เป็นไร",
+          "ttsText": "ไม่เป็นไร",
+          "english": "No worries!",
+          "tokens": [
+            "mai_pen_rai"
+          ]
+        },
+        "opt_c": {
+          "display": "Khòop khun!",
+          "native": "ขอบคุณ",
+          "ttsText": "ขอบคุณ",
+          "english": "Thank you!",
+          "tokens": [
+            "khop",
+            "khun"
+          ]
+        },
+        "opt_d": {
+          "display": "Sàbaai dii mǎi?",
+          "native": "สบายดีไหม",
+          "ttsText": "สบายดีไหม",
+          "english": "How are you?",
+          "tokens": [
+            "sabaai_dii",
+            "mai_q"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch1_s2_t2": {
+      "partnerLine": {
+        "display": "Mâi pen rai khâ! Sàbaai dii mǎi khá?",
+        "native": "ไม่เป็นไรค่ะ สบายดีไหมคะ",
+        "ttsText": "ไม่เป็นไรค่ะ สบายดีไหมคะ",
+        "english": "No worries! How are you?",
+        "tokens": [
+          "mai_pen_rai",
+          "kha",
+          "sabaai_dii",
+          "mai_q",
+          "kha_q"
+        ]
+      },
+      "promptEnglish": "Tell her you are not doing too well today.",
+      "targetLine": {
+        "display": "Mâi khôi sàbaai.",
+        "native": "ไม่ค่อยสบาย",
+        "ttsText": "ไม่ค่อยสบาย",
+        "english": "I'm not doing too well.",
+        "tokens": [
+          "mai_khoi",
+          "sabaai"
+        ],
+        "coaching": "mâi khôi = not very."
+      },
+      "gapTemplate": {
+        "before": "",
+        "after": " sàbaai.",
+        "nativeBefore": "",
+        "nativeAfter": "สบาย",
+        "beforeTokens": [],
+        "afterTokens": [
+          "sabaai"
+        ]
+      },
+      "options": {
+        "opt_a": {
+          "display": "Mâi khôi",
+          "native": "ไม่ค่อย",
+          "ttsText": "ไม่ค่อย",
+          "english": "not very",
+          "tokens": [
+            "mai_khoi"
+          ]
+        },
+        "opt_b": {
+          "display": "Yang",
+          "native": "ยัง",
+          "ttsText": "ยัง",
+          "english": "still",
+          "tokens": [
+            "yang"
+          ]
+        },
+        "opt_c": {
+          "display": "Khòop khun",
+          "native": "ขอบคุณ",
+          "ttsText": "ขอบคุณ",
+          "english": "thank you",
+          "tokens": [
+            "khop",
+            "khun"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch1_s2_t3": {
+      "partnerLine": {
+        "display": "Ôo, khǒo thôot khâ! Mǎa khǒng chǎn!",
+        "native": "โอ้ ขอโทษค่ะ หมาของฉัน",
+        "ttsText": "โอ้ ขอโทษค่ะ หมาของฉัน",
+        "english": "Oh, sorry! My dog!",
+        "tokens": [
+          "oo",
+          "khoo_thoot",
+          "kha",
+          "maa_dog",
+          "khong",
+          "chan"
+        ]
+      },
+      "promptEnglish": "Her dog jumps on you. Say: It's okay! Your dog is cute!",
+      "targetLine": {
+        "display": "Mâi pen rai! Mǎa khǒng khun nâa rák!",
+        "native": "ไม่เป็นไร หมาของคุณน่ารัก",
+        "ttsText": "ไม่เป็นไร หมาของคุณน่ารัก",
+        "english": "It's okay! Your dog is cute!",
+        "tokens": [
+          "mai_pen_rai",
+          "maa_dog",
+          "khong",
+          "khun",
+          "naa_rak"
+        ],
+        "coaching": "nâa rák = cute. khǒng khun = yours."
+      },
+      "gapTemplate": null,
+      "options": null,
+      "chunks": {
+        "c1": {
+          "display": "mâi pen rai",
+          "native": "ไม่เป็นไร",
+          "ttsText": "ไม่เป็นไร",
+          "english": "you're welcome / no worries",
+          "tokens": [
+            "mai_pen_rai"
+          ]
+        },
+        "c2": {
+          "display": "mǎa khǒng khun",
+          "native": "หมาของคุณ",
+          "ttsText": "หมาของคุณ",
+          "english": "dog of / belonging to you",
+          "tokens": [
+            "maa_dog",
+            "khong",
+            "khun"
+          ]
+        },
+        "c3": {
+          "display": "nâa rák",
+          "native": "น่ารัก",
+          "ttsText": "น่ารัก",
+          "english": "cute",
+          "tokens": [
+            "naa_rak"
+          ]
+        }
+      }
+    },
+    "ch1_s3_t1": {
+      "partnerLine": {
+        "display": "Sàwàtdii khâ! Chǎn chûu Nók. Khun chûu àrai khá?",
+        "native": "สวัสดีค่ะ ฉันชื่อนก คุณชื่ออะไรคะ",
+        "ttsText": "สวัสดีค่ะ ฉันชื่อนก คุณชื่ออะไรคะ",
+        "english": "Hi! I'm Nok. What's your name?",
+        "tokens": [
+          "sawatdii",
+          "kha",
+          "chan",
+          "chuu",
+          "nok",
+          "khun",
+          "chuu",
+          "arai",
+          "kha_q"
+        ]
+      },
+      "promptEnglish": "Tell Nok your name is Sam.",
+      "targetLine": {
+        "display": "Chûu Roochí.",
+        "native": "ชื่อโรชิ",
+        "ttsText": "ชื่อโรชิ",
+        "english": "My name is Sam.",
+        "tokens": [
+          "chuu",
+          "sam"
+        ],
+        "coaching": "chûu + name. The pronoun can be dropped."
+      },
+      "gapTemplate": {
+        "before": "",
+        "after": " Roochí.",
+        "nativeBefore": "",
+        "nativeAfter": "โรชิ",
+        "beforeTokens": [],
+        "afterTokens": [
+          "sam"
+        ]
+      },
+      "options": {
+        "opt_a": {
+          "display": "Chûu",
+          "native": "ชื่อ",
+          "ttsText": "ชื่อ",
+          "english": "am named",
+          "tokens": [
+            "chuu"
+          ]
+        },
+        "opt_b": {
+          "display": "Châwp",
+          "native": "ชอบ",
+          "ttsText": "ชอบ",
+          "english": "like",
+          "tokens": [
+            "chawp"
+          ]
+        },
+        "opt_c": {
+          "display": "Ao",
+          "native": "เอา",
+          "ttsText": "เอา",
+          "english": "want",
+          "tokens": [
+            "ao"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch1_s3_t2": {
+      "partnerLine": {
+        "display": "Khun bpen khon Thai mǎi khá?",
+        "native": "คุณเป็นคนไทยไหมคะ",
+        "ttsText": "คุณเป็นคนไทยไหมคะ",
+        "english": "Are you Thai?",
+        "tokens": [
+          "khun",
+          "bpen",
+          "khon",
+          "thai",
+          "mai_q",
+          "kha_q"
+        ]
+      },
+      "promptEnglish": "You are American. Answer Nok.",
+      "targetLine": {
+        "display": "Mâi châi, bpen khon Àmeerígan.",
+        "native": "ไม่ใช่ เป็นคนอเมริกัน",
+        "ttsText": "ไม่ใช่ เป็นคนอเมริกัน",
+        "english": "No, I'm American.",
+        "tokens": [
+          "mai_chai",
+          "bpen",
+          "khon",
+          "amerigan"
+        ],
+        "coaching": "mâi châi = no (not so). bpen khon + nationality."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Mâi châi, bpen khon Àmeerígan.",
+          "native": "ไม่ใช่ เป็นคนอเมริกัน",
+          "ttsText": "ไม่ใช่ เป็นคนอเมริกัน",
+          "english": "No, I'm American.",
+          "tokens": [
+            "mai_chai",
+            "bpen",
+            "khon",
+            "amerigan"
+          ]
+        },
+        "opt_b": {
+          "display": "Châi, bpen khon Thai.",
+          "native": "ใช่ เป็นคนไทย",
+          "ttsText": "ใช่ เป็นคนไทย",
+          "english": "Yes, I'm Thai.",
+          "tokens": [
+            "chai",
+            "bpen",
+            "khon",
+            "thai"
+          ]
+        },
+        "opt_c": {
+          "display": "Mâi châi, chûu khon Àmeerígan.",
+          "native": "ไม่ใช่ ชื่อคนอเมริกัน",
+          "ttsText": "ไม่ใช่ ชื่อคนอเมริกัน",
+          "english": "No, my name is American.",
+          "tokens": [
+            "mai_chai",
+            "chuu",
+            "khon",
+            "amerigan"
+          ]
+        },
+        "opt_d": {
+          "display": "Châwp khon Àmeerígan.",
+          "native": "ชอบคนอเมริกัน",
+          "ttsText": "ชอบคนอเมริกัน",
+          "english": "I like Americans.",
+          "tokens": [
+            "chawp",
+            "khon",
+            "amerigan"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch1_s4_t1": {
+      "partnerLine": {
+        "display": "Chǎn bpen khon Yîipùn. Láew khun lâ?",
+        "native": "ฉันเป็นคนญี่ปุ่น แล้วคุณล่ะ",
+        "ttsText": "ฉันเป็นคนญี่ปุ่น แล้วคุณล่ะ",
+        "english": "I'm Japanese. And you?",
+        "tokens": [
+          "chan",
+          "bpen",
+          "khon",
+          "yiipun",
+          "laew",
+          "khun",
+          "la"
+        ]
+      },
+      "promptEnglish": "Say: I'm American.",
+      "targetLine": {
+        "display": "Bpen khon Àmeerígan.",
+        "native": "เป็นคนอเมริกัน",
+        "ttsText": "เป็นคนอเมริกัน",
+        "english": "I'm American.",
+        "tokens": [
+          "bpen",
+          "khon",
+          "amerigan"
+        ],
+        "coaching": "bpen khon + nationality."
+      },
+      "gapTemplate": null,
+      "options": null,
+      "chunks": {
+        "c1": {
+          "display": "bpen",
+          "native": "เป็น",
+          "ttsText": "เป็น",
+          "english": "to be",
+          "tokens": [
+            "bpen"
+          ]
+        },
+        "c2": {
+          "display": "khon",
+          "native": "คน",
+          "ttsText": "คน",
+          "english": "person",
+          "tokens": [
+            "khon"
+          ]
+        },
+        "c3": {
+          "display": "Àmeerígan",
+          "native": "อเมริกัน",
+          "ttsText": "อเมริกัน",
+          "english": "American",
+          "tokens": [
+            "amerigan"
+          ]
+        }
+      }
+    },
+    "ch1_s4_t2": {
+      "partnerLine": {
+        "display": "Khòop khun sǎmràp náam khâ!",
+        "native": "ขอบคุณสำหรับน้ำค่ะ",
+        "ttsText": "ขอบคุณสำหรับน้ำค่ะ",
+        "english": "Thanks for the water!",
+        "tokens": [
+          "khop",
+          "khun",
+          "samrap",
+          "naam",
+          "kha"
+        ]
+      },
+      "promptEnglish": "You shared your water. Reply to her thanks.",
+      "targetLine": {
+        "display": "Mâi pen rai!",
+        "native": "ไม่เป็นไร",
+        "ttsText": "ไม่เป็นไร",
+        "english": "You're welcome!",
+        "tokens": [
+          "mai_pen_rai"
+        ],
+        "coaching": "mâi pen rai: the all-purpose \"no problem\"."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Mâi pen rai!",
+          "native": "ไม่เป็นไร",
+          "ttsText": "ไม่เป็นไร",
+          "english": "You're welcome!",
+          "tokens": [
+            "mai_pen_rai"
+          ]
+        },
+        "opt_b": {
+          "display": "Khǒo thôot!",
+          "native": "ขอโทษ",
+          "ttsText": "ขอโทษ",
+          "english": "Sorry!",
+          "tokens": [
+            "khoo_thoot"
+          ]
+        },
+        "opt_c": {
+          "display": "Khòop khun!",
+          "native": "ขอบคุณ",
+          "ttsText": "ขอบคุณ",
+          "english": "Thank you!",
+          "tokens": [
+            "khop",
+            "khun"
+          ]
+        },
+        "opt_d": {
+          "display": "Sàwàtdii!",
+          "native": "สวัสดี",
+          "ttsText": "สวัสดี",
+          "english": "Hello!",
+          "tokens": [
+            "sawatdii"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch1_s4_t3": {
+      "partnerLine": {
+        "display": "Yin dii thîi dâi rúu jàk khâ! Laa gòn!",
+        "native": "ยินดีที่ได้รู้จักค่ะ ลาก่อน",
+        "ttsText": "ยินดีที่ได้รู้จักค่ะ ลาก่อน",
+        "english": "Nice to meet you! Bye!",
+        "tokens": [
+          "yin_dii",
+          "thii",
+          "dai",
+          "ruu_jak",
+          "kha",
+          "laa_gon"
+        ]
+      },
+      "promptEnglish": "Say: Likewise! Bye!",
+      "targetLine": {
+        "display": "Yin dii mʉ̌an gan! Laa gòn!",
+        "native": "ยินดีเหมือนกัน ลาก่อน",
+        "ttsText": "ยินดีเหมือนกัน ลาก่อน",
+        "english": "Glad too! Bye!",
+        "tokens": [
+          "yin_dii",
+          "muan_gan",
+          "laa_gon"
+        ],
+        "coaching": "mʉ̌an gan = same here."
+      },
+      "gapTemplate": null,
+      "options": null,
+      "chunks": {
+        "c1": {
+          "display": "yin dii",
+          "native": "ยินดี",
+          "ttsText": "ยินดี",
+          "english": "glad",
+          "tokens": [
+            "yin_dii"
+          ]
+        },
+        "c2": {
+          "display": "mʉ̌an gan",
+          "native": "เหมือนกัน",
+          "ttsText": "เหมือนกัน",
+          "english": "likewise / same here",
+          "tokens": [
+            "muan_gan"
+          ]
+        },
+        "c3": {
+          "display": "laa gòn",
+          "native": "ลาก่อน",
+          "ttsText": "ลาก่อน",
+          "english": "goodbye",
+          "tokens": [
+            "laa_gon"
+          ]
+        }
+      }
+    }
+  }
+}

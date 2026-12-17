@@ -1,0 +1,37 @@
+#wordPhotoStrip {
+  display: flex;
+  gap: 10px;
+  padding: 2px 0 10px;
+  overflow: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  max-height: 24dvh;
+}
+.peek {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  flex: 1 0 min(100%, 315px);
+  max-width: 390px;
+  padding: 8px;
+  scroll-snap-align: start;
+  animation: peek-in .28s ease-out;
+}
+.peekCopy { flex: 1; padding-left: 12px; min-width: 0; overflow-wrap: anywhere; }
+.peekCopy .eyebrow { color: var(--accent); font-size: 10px; }
+.peekWord { font-size: 19px; font-weight: 650; line-height: 1.35; }
+.peekCopy .eyebrow, .peekCopy .translation { display: block; }
+.peekWord, .peekCopy .native { display: inline; }
+.peekCopy .native { margin-left: 6px; font-size: 14px; }
+.peek img, #wordPopoverPhoto img { display: block; border-radius: 11px; object-fit: cover; }
+.peek img { width: 72px; height: 72px; }
+.peek button:last-child { color: var(--muted); }
+#wordPopoverPhoto img { width: 96px; height: 96px; border-radius: 16px; }
+@keyframes peek-in { from { transform: translateY(8px); opacity: 0; } }
+@media (max-width: 700px) {
+  .peek { flex-basis: 100%; max-width: none; }
+  .peek:not(:only-child) { flex-basis: 93%; }
+}
+@media (prefers-reduced-motion: reduce) { .peek { animation: none; } }

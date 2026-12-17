@@ -1,0 +1,16 @@
+{
+  "name": "Street Talk — Context-First Conversational Language Game",
+  "short_name": "Street Talk",
+  "description": "Learn beginner languages through real everyday conversations, tone-marked pronunciation, native audio, and optional real-photo word cues.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#FAF8F4",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

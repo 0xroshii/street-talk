@@ -1,0 +1,1605 @@
+{
+  "version": "1.0.0",
+  "chapters": [
+    {
+      "id": "ch1_hellos",
+      "order": 1,
+      "icon": "wave",
+      "sceneIds": [
+        "ch1_s1",
+        "ch1_s2",
+        "ch1_s3",
+        "ch1_s4"
+      ]
+    },
+    {
+      "id": "ch2_ordering",
+      "order": 2,
+      "icon": "cup",
+      "sceneIds": [
+        "ch2_s1",
+        "ch2_s2",
+        "ch2_s3",
+        "ch2_s4"
+      ]
+    },
+    {
+      "id": "ch3_prices",
+      "order": 3,
+      "icon": "coin",
+      "sceneIds": [
+        "ch3_s1",
+        "ch3_s2",
+        "ch3_s3",
+        "ch3_s4"
+      ]
+    },
+    {
+      "id": "ch4_directions",
+      "order": 4,
+      "icon": "map",
+      "sceneIds": [
+        "ch4_s1",
+        "ch4_s2",
+        "ch4_s3",
+        "ch4_s4"
+      ]
+    },
+    {
+      "id": "ch5_time",
+      "order": 5,
+      "icon": "clock",
+      "sceneIds": [
+        "ch5_s1",
+        "ch5_s2",
+        "ch5_s3",
+        "ch5_s4"
+      ]
+    },
+    {
+      "id": "ch6_likes_pets",
+      "order": 6,
+      "icon": "paw",
+      "sceneIds": [
+        "ch6_s1",
+        "ch6_s2",
+        "ch6_s3",
+        "ch6_s4"
+      ]
+    },
+    {
+      "id": "ch7_survival",
+      "order": 7,
+      "icon": "medkit",
+      "sceneIds": [
+        "ch7_s1",
+        "ch7_s2",
+        "ch7_s3",
+        "ch7_s4"
+      ]
+    },
+    {
+      "id": "ch8_boss",
+      "order": 8,
+      "icon": "spark",
+      "sceneIds": [
+        "ch8_s1",
+        "ch8_s2",
+        "ch8_s3",
+        "ch8_s4"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "ch1_s1",
+      "chapterId": "ch1_hellos",
+      "settingIcon": "cafe",
+      "partnerRoleKey": "role.barista",
+      "turns": [
+        {
+          "id": "ch1_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "greeting_reply",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch1_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "xiexie",
+          "newPhotoIds": [
+            "coffee"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch1_s1_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "bu_keqi",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch1_s2",
+      "chapterId": "ch1_hellos",
+      "settingIcon": "park",
+      "partnerRoleKey": "role.neighbor",
+      "turns": [
+        {
+          "id": "ch1_s2_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "duibuqi",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch1_s2_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "bu_tai_hao",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch1_s2_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "mei_guanxi",
+          "newPhotoIds": [
+            "dog"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch1_s3",
+      "chapterId": "ch1_hellos",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.classmate",
+      "turns": [
+        {
+          "id": "ch1_s3_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "jiao_name",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch1_s3_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "nationality",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch1_s4",
+      "chapterId": "ch1_hellos",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.traveler",
+      "turns": [
+        {
+          "id": "ch1_s4_t1",
+          "mode": "chunk_build",
+          "mistakeTag": "nationality",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        },
+        {
+          "id": "ch1_s4_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "bu_keqi",
+          "newPhotoIds": [
+            "water"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch1_s4_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "goodbye",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch2_s1",
+      "chapterId": "ch2_ordering",
+      "settingIcon": "cup",
+      "partnerRoleKey": "role.cashier",
+      "turns": [
+        {
+          "id": "ch2_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "wo_yao",
+          "newPhotoIds": [
+            "milk_tea"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch2_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "naicha_lvcha",
+          "newPhotoIds": [
+            "cup",
+            "green_tea"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch2_s1_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "bu_yao_bing",
+          "newPhotoIds": [
+            "ice"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch2_s2",
+      "chapterId": "ch2_ordering",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.vendor",
+      "turns": [
+        {
+          "id": "ch2_s2_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "qing_gei_wo",
+          "newPhotoIds": [
+            "cup",
+            "soda"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch2_s2_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "qishui_family",
+          "newPhotoIds": [
+            "soda",
+            "cup"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch2_s2_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "liang_bei",
+          "newPhotoIds": [
+            "cup"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch2_s3",
+      "chapterId": "ch2_ordering",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.server",
+      "turns": [
+        {
+          "id": "ch2_s3_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "mifan_wan",
+          "newPhotoIds": [
+            "bowl",
+            "rice"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch2_s3_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "food_items",
+          "newPhotoIds": [
+            "noodles",
+            "dumplings"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch2_s3_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "liang_bei",
+          "newPhotoIds": [
+            "cup",
+            "beer"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch2_s4",
+      "chapterId": "ch2_ordering",
+      "settingIcon": "park",
+      "partnerRoleKey": "role.vendor",
+      "turns": [
+        {
+          "id": "ch2_s4_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "kele",
+          "newPhotoIds": [
+            "cola",
+            "cup"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch2_s4_t2",
+          "mode": "chunk_build",
+          "mistakeTag": "bingqilin_n",
+          "newPhotoIds": [
+            "ice_cream",
+            "chocolate"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch3_s1",
+      "chapterId": "ch3_prices",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.vendor",
+      "turns": [
+        {
+          "id": "ch3_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "duoshao_qian",
+          "newPhotoIds": [
+            "apple",
+            "money"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch3_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "liu_six",
+          "newPhotoIds": [
+            "coin"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch3_s1_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "er_vs_liang",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch3_s2",
+      "chapterId": "ch3_prices",
+      "settingIcon": "cafe",
+      "partnerRoleKey": "role.barista",
+      "turns": [
+        {
+          "id": "ch3_s2_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "er_vs_liang",
+          "newPhotoIds": [
+            "cup",
+            "coffee",
+            "coin"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch3_s2_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "payment",
+          "newPhotoIds": [
+            "money",
+            "credit_card"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch3_s3",
+      "chapterId": "ch3_prices",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.vendor",
+      "turns": [
+        {
+          "id": "ch3_s3_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "tai_gui_le",
+          "newPhotoIds": [
+            "coin"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch3_s3_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "big_numbers",
+          "newPhotoIds": [
+            "coin"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch3_s3_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "si_vs_shi",
+          "newPhotoIds": [
+            "coin"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch3_s4",
+      "chapterId": "ch3_prices",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.server",
+      "turns": [
+        {
+          "id": "ch3_s4_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "maidan",
+          "newPhotoIds": [
+            "receipt"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch3_s4_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "ling_zero",
+          "newPhotoIds": [
+            "coin"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch3_s4_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "payment",
+          "newPhotoIds": [
+            "phone"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_s1",
+      "chapterId": "ch4_directions",
+      "settingIcon": "taxi",
+      "partnerRoleKey": "role.driver",
+      "turns": [
+        {
+          "id": "ch4_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "wo_yao_qu",
+          "newPhotoIds": [
+            "airport"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch4_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "transport_nouns",
+          "newPhotoIds": [
+            "airplane"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch4_s1_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "shifu_thanks",
+          "newPhotoIds": [
+            "airport"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_s2",
+      "chapterId": "ch4_directions",
+      "settingIcon": "map",
+      "partnerRoleKey": "role.staff",
+      "turns": [
+        {
+          "id": "ch4_s2_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "zai_nali",
+          "newPhotoIds": [
+            "subway"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch4_s2_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "left_right",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch4_s3",
+      "chapterId": "ch4_directions",
+      "settingIcon": "taxi",
+      "partnerRoleKey": "role.attendant",
+      "turns": [
+        {
+          "id": "ch4_s3_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "transport_nouns",
+          "newPhotoIds": [
+            "motorcycle",
+            "gasoline"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch4_s3_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "zai_nali",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch4_s3_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "left_right",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_s4",
+      "chapterId": "ch4_directions",
+      "settingIcon": "map",
+      "partnerRoleKey": "role.friend",
+      "turns": [
+        {
+          "id": "ch4_s4_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "ditie",
+          "newPhotoIds": [
+            "subway",
+            "taxi"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch4_s4_t2",
+          "mode": "chunk_build",
+          "mistakeTag": "wo_yao_qu",
+          "newPhotoIds": [
+            "hotel"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5_s1",
+      "chapterId": "ch5_time",
+      "settingIcon": "cafe",
+      "partnerRoleKey": "role.barista",
+      "turns": [
+        {
+          "id": "ch5_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "zaoshang_hao",
+          "newPhotoIds": [
+            "sun"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch5_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "ji_dian",
+          "newPhotoIds": [
+            "clock"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch5_s1_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "jintian_mingtian",
+          "newPhotoIds": [
+            "clock",
+            "laptop"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5_s2",
+      "chapterId": "ch5_time",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.friend",
+      "turns": [
+        {
+          "id": "ch5_s2_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "jintian_mingtian",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch5_s2_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "liu_six",
+          "newPhotoIds": [
+            "clock",
+            "moon"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch5_s2_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "plans",
+          "newPhotoIds": [
+            "restaurant"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5_s3",
+      "chapterId": "ch5_time",
+      "settingIcon": "hotel",
+      "partnerRoleKey": "role.clerk",
+      "turns": [
+        {
+          "id": "ch5_s3_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "liu_six",
+          "newPhotoIds": [
+            "sun",
+            "clock"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch5_s3_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "goodbye",
+          "newPhotoIds": [
+            "sun",
+            "clock"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch5_s4",
+      "chapterId": "ch5_time",
+      "settingIcon": "park",
+      "partnerRoleKey": "role.neighbor",
+      "turns": [
+        {
+          "id": "ch5_s4_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "time_order",
+          "newPhotoIds": [
+            "clock"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch5_s4_t2",
+          "mode": "chunk_build",
+          "mistakeTag": "time_order",
+          "newPhotoIds": [
+            "clock",
+            "bed",
+            "moon"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6_s1",
+      "chapterId": "ch6_likes_pets",
+      "settingIcon": "cafe",
+      "partnerRoleKey": "role.owner",
+      "turns": [
+        {
+          "id": "ch6_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "hen_xihuan",
+          "newPhotoIds": [
+            "cat"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch6_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "zhe_na_zhi",
+          "newPhotoIds": [
+            "cat"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch6_s1_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "hen_keai_vs_henduo",
+          "newPhotoIds": [
+            "cat"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6_s2",
+      "chapterId": "ch6_likes_pets",
+      "settingIcon": "park",
+      "partnerRoleKey": "role.neighbor",
+      "turns": [
+        {
+          "id": "ch6_s2_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "hen_keai_vs_henduo",
+          "newPhotoIds": [
+            "dog"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch6_s2_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "xihuan_no_shi",
+          "newPhotoIds": [
+            "dog",
+            "cat"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch6_s2_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "xihuan_shenme",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6_s3",
+      "chapterId": "ch6_likes_pets",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.classmate",
+      "turns": [
+        {
+          "id": "ch6_s3_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "family",
+          "newPhotoIds": [
+            "mom",
+            "girl",
+            "dad"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch6_s3_t2",
+          "mode": "chunk_build",
+          "mistakeTag": "family",
+          "newPhotoIds": [
+            "grandpa",
+            "grandma",
+            "cat"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6_s4",
+      "chapterId": "ch6_likes_pets",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.coworker",
+      "turns": [
+        {
+          "id": "ch6_s4_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "xihuan_no_shi",
+          "newPhotoIds": [
+            "stock_chart"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch6_s4_t2",
+          "mode": "chunk_build",
+          "mistakeTag": "rinei_jiaoyi",
+          "newPhotoIds": [
+            "stock_exchange"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_s1",
+      "chapterId": "ch7_survival",
+      "settingIcon": "hotel",
+      "partnerRoleKey": "role.clerk",
+      "turns": [
+        {
+          "id": "ch7_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "hotel_checkin",
+          "newPhotoIds": [
+            "passport"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch7_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "wifi",
+          "newPhotoIds": [
+            "key"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch7_s1_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "shuo_man",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_s2",
+      "chapterId": "ch7_survival",
+      "settingIcon": "medkit",
+      "partnerRoleKey": "role.pharmacist",
+      "turns": [
+        {
+          "id": "ch7_s2_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "shengbing",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch7_s2_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "feichang_bu_shufu",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch7_s2_t3",
+          "mode": "chunk_build",
+          "mistakeTag": "ting_bu_dong",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_s3",
+      "chapterId": "ch7_survival",
+      "settingIcon": "medkit",
+      "partnerRoleKey": "role.doctor",
+      "turns": [
+        {
+          "id": "ch7_s3_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "zai_shuo",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch7_s3_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "bu_shufu",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch7_s4",
+      "chapterId": "ch7_survival",
+      "settingIcon": "map",
+      "partnerRoleKey": "role.passerby",
+      "turns": [
+        {
+          "id": "ch7_s4_t1",
+          "mode": "chunk_build",
+          "mistakeTag": "shuo_man",
+          "newPhotoIds": [
+            "hospital",
+            "road"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        },
+        {
+          "id": "ch7_s4_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "ting_bu_dong",
+          "newPhotoIds": [
+            "hospital"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch8_s1",
+      "chapterId": "ch8_boss",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.vendor",
+      "turns": [
+        {
+          "id": "ch8_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "greeting_reply",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "qishui_family",
+          "newPhotoIds": [
+            "cup"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s1_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "duoshao_qian",
+          "newPhotoIds": [
+            "money"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s1_t4",
+          "mode": "chunk_build",
+          "mistakeTag": "bai_vs_bei",
+          "newPhotoIds": [
+            "coin"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_s2",
+      "chapterId": "ch8_boss",
+      "settingIcon": "cafe",
+      "partnerRoleKey": "role.friend",
+      "turns": [
+        {
+          "id": "ch8_s2_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "wo_yao",
+          "newPhotoIds": [
+            "sun",
+            "cup",
+            "coffee"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s2_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "hen_keai_vs_henduo",
+          "newPhotoIds": [
+            "cat"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s2_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hen_xihuan",
+          "newPhotoIds": [
+            "cat"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s2_t4",
+          "mode": "chunk_build",
+          "mistakeTag": "bingqilin_n",
+          "newPhotoIds": [
+            "cola",
+            "chocolate",
+            "ice_cream"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_s3",
+      "chapterId": "ch8_boss",
+      "settingIcon": "taxi",
+      "partnerRoleKey": "role.driver",
+      "turns": [
+        {
+          "id": "ch8_s3_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "wo_yao_qu",
+          "newPhotoIds": [
+            "airport"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s3_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "shuo_man",
+          "newPhotoIds": [
+            "airport",
+            "clock",
+            "coin"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s3_t3",
+          "mode": "gap_fill",
+          "mistakeTag": "bai_vs_bei",
+          "newPhotoIds": [
+            "coin"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s3_t4",
+          "mode": "chunk_build",
+          "mistakeTag": "feichang_bu_shufu",
+          "newPhotoIds": [
+            "hospital"
+          ],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_s4",
+      "chapterId": "ch8_boss",
+      "settingIcon": "hotel",
+      "partnerRoleKey": "role.bartender",
+      "turns": [
+        {
+          "id": "ch8_s4_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "nationality",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s4_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "liang_bei",
+          "newPhotoIds": [
+            "beer",
+            "cup"
+          ],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s4_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "bu_keqi",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c",
+            "opt_d"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch8_s4_t4",
+          "mode": "chunk_build",
+          "mistakeTag": "goodbye",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        }
+      ]
+    }
+  ]
+}
