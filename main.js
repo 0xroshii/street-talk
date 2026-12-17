@@ -226,6 +226,8 @@
     audio?.setOptions({ slow: settings.slow });
     if (!pack) return;
     $('nativeLabel').textContent = 'Show ' + (pack.nativeScriptLabel || 'native script');
+    $('toggleNativeScript').closest('label').hidden = !pack.nativeScriptLabel;
+    $('toggleToneColors').closest('label').hidden = !pack.toneColors;
     $('toneLegend').hidden = !settings.tones || !pack.toneLegend?.length;
     $('toneLegend').innerHTML = (pack.toneLegend || []).map(t =>
       '<span class="tone-' + Number(t.tone) + '"><b>' + esc(t.example) + '</b> ' +
@@ -261,11 +263,30 @@
       $('langSelect').replaceChildren(...data.availablePacks.map(p =>
         new Option((p.shortName || p.name) + (p.isSample ? ' (sample)' : ''), p.lang)));
       $('langSelect').value = data.lang;
+      if ($('languageGrid')) {
+        $('languageGrid').innerHTML = data.availablePacks.map(p =>
+          '<button type="button" class="langCard" data-lang-pick="' + esc(p.lang) +
+          '" aria-pressed="' + (p.lang === data.lang) + '"><strong>' +
+          esc(p.shortName || p.name) + (p.isSample ? ' (sample)' : '') +
+          '</strong><span>' + esc(p.sample || p.name) + '</span></button>'
+        ).join('');
+      }
+      if ($('languageBtn')) $('languageBtn').disabled = false;
+      try {
+        const u = new URL(location.href);
+        if (u.protocol !== 'file:' && u.searchParams.get('lang') !== data.lang) {
+          u.searchParams.set('lang', data.lang);
+          history.replaceState(null, '', u);
+        }
+      } catch {}
       syncSettings();
       if (pendingRun) renderRun();
       else home();
       if (lang !== data.lang) $('settingsStatus').textContent = 'Loaded ' + pack.name + ' instead.';
-      else $('settingsDrawer').close();
+      else {
+        $('settingsDrawer').close();
+        $('languageDrawer')?.close();
+      }
     } catch (error) {
       if (pack) {
         $('langSelect').value = data.lang;
@@ -547,6 +568,18 @@
     syncSettings();
     $('settingsDrawer').showModal();
   };
+  if ($('languageBtn')) {
+    $('languageBtn').onclick = () => {
+      $('languageDrawer')?.showModal();
+    };
+  }
+  if ($('languageGrid')) {
+    $('languageGrid').onclick = event => {
+      const btn = event.target.closest('[data-lang-pick]');
+      if (!btn) return;
+      load(btn.dataset.langPick);
+    };
+  }
   $('langSelect').onchange = event => load(event.target.value);
   for (const [id, key] of Object.entries(toggles)) {
     $(id).onchange = event => changeSetting(key, event.target.checked);

@@ -1,10 +1,24 @@
-// Street Talk data loader. Offline first: window.__STREET_TALK_DATA__ (single-file export) before any fetch().
-//   window.__STREET_TALK_DATA__ = { scenarios: {...}, packs: { 'zh-CN': {...}, 'th-TH': {...} } }
+// Street Talk data loader (13 languages, lazy HTTP loading + zero-network offline bundle fallback).
+//   window.__STREET_TALK_DATA__ = { scenarios: {...}, packs: { 'zh-CN': {...}, ... } }
 //   window.__STREET_TALK_PHOTOS__ = { [photoId]: 'data:image/webp;base64,...' }   (optional)
-// API: window.StreetTalkData = { KNOWN_LANGS, load({ lang }), resolveToken(pack, tokenId), resolveTokens(pack, ids),
-//      turnCoverage(scenarios, pack), pickLang(lang) }
 (() => {
-  const KNOWN_LANGS = ['zh-CN', 'th-TH'];
+  const CATALOG = [
+    { lang: 'zh-CN', name: 'Mandarin Chinese (Pinyin-First)', shortName: 'Mandarin', sample: 'Nǐ hǎo · Wǒ hěn hǎo · Bú kèqi' },
+    { lang: 'th-TH', name: 'Thai (Romanized-First)', shortName: 'Thai', sample: 'Sawàtdii · Sàbaai dii · Khòp khun' },
+    { lang: 'ja-JP', name: 'Japanese (Romaji-First)', shortName: 'Japanese', sample: 'Konnichiwa · Arigatō · Kudasai' },
+    { lang: 'es-ES', name: 'Spanish', shortName: 'Spanish', sample: 'Hola · ¿Cómo estás? · Por favor' },
+    { lang: 'fr-FR', name: 'French', shortName: 'French', sample: 'Bonjour · Je voudrais · Merci' },
+    { lang: 'el-GR', name: 'Greek (Romanized-First)', shortName: 'Greek', sample: 'Geiá sou · Efcharistó · Póso káni?' },
+    { lang: 'de-DE', name: 'German', shortName: 'German', sample: 'Hallo · Ich möchte · Danke schön' },
+    { lang: 'ru-RU', name: 'Russian (Romanized-First)', shortName: 'Russian', sample: 'Privét · Spasíbo · Pozháluysta' },
+    { lang: 'ar-SA', name: 'Arabic (Romanized-First)', shortName: 'Arabic', sample: 'Marḥaban · Shukran · Min faḍlik' },
+    { lang: 'haw-US', name: 'Hawaiian (ʻŌlelo Hawaiʻi)', shortName: 'Hawaiian', sample: 'Aloha · Pehea ʻoe? · Mahalo' },
+    { lang: 'vi-VN', name: 'Vietnamese', shortName: 'Vietnamese', sample: 'Xin chào · Cảm ơn · Bao nhiêu tiền?' },
+    { lang: 'pt-BR', name: 'Portuguese (Brazilian)', shortName: 'Portuguese', sample: 'Olá · Tudo bem? · Obrigado' },
+    { lang: 'en-US', name: 'English (Everyday Beginner)', shortName: 'English', sample: 'Hi there · Could I get · Thank you' },
+  ];
+  const KNOWN_LANGS = CATALOG.map((c) => c.lang);
+  const CATALOG_BY_LANG = Object.fromEntries(CATALOG.map((c) => [c.lang, c]));
   const DEFAULT_LANG = 'zh-CN';
   const cache = new Map();
 
@@ -35,25 +49,33 @@
     return p;
   }
 
-  // Pack file for a language: full pack first, then its sample.
   async function fetchPack(lang) {
     try { return await fetchJSON(`packs/${lang}.json`); } catch { /* try sample */ }
     return fetchJSON(`packs/${lang}.sample.json`);
   }
 
-  const FALLBACK_TOKEN = (tokenId) => ({ id: tokenId, display: String(tokenId), native: '', ttsText: String(tokenId), english: '', hook: '', syllables: [], photoId: null, watchOut: null });
+  const FALLBACK_TOKEN = (tokenId) => ({
+    id: tokenId, display: String(tokenId), native: '', ttsText: String(tokenId),
+    english: '', hook: '', syllables: [], photoId: null, watchOut: null,
+  });
+
   function resolveToken(pack, tokenId) {
     const entry = pack && pack.lexicon && pack.lexicon[tokenId];
     if (!entry) return FALLBACK_TOKEN(tokenId);
     return {
-      id: tokenId, display: entry.display || String(tokenId), native: entry.native || '', ttsText: entry.ttsText || entry.native || entry.display || String(tokenId),
-      english: entry.english || '', hook: entry.hook || '', syllables: Array.isArray(entry.syllables) ? entry.syllables : [],
-      photoId: entry.photoId || null, watchOut: entry.watchOut || null,
+      id: tokenId,
+      display: entry.display || String(tokenId),
+      native: entry.native || '',
+      ttsText: entry.ttsText || entry.native || entry.display || String(tokenId),
+      english: entry.english || '',
+      hook: entry.hook || '',
+      syllables: Array.isArray(entry.syllables) ? entry.syllables : [],
+      photoId: entry.photoId || null,
+      watchOut: entry.watchOut || null,
     };
   }
   const resolveTokens = (pack, ids) => (ids || []).map((id) => resolveToken(pack, id));
 
-  // Chapters whose every turn is authored in this pack (a sample pack may cover only chapter 1).
   function turnCoverage(scenarios, pack) {
     const turns = (pack && pack.turns) || {};
     return scenarios.chapters.slice().sort((a, b) => a.order - b.order).filter((ch) => ch.sceneIds.every((sid) => {
@@ -63,7 +85,15 @@
   }
 
   function describe(lang, pack, scenarios) {
-    return { lang, name: pack.name || lang, shortName: pack.shortName || lang, isSample: !!pack.isSample, chapterIds: turnCoverage(scenarios, pack) };
+    const meta = CATALOG_BY_LANG[lang] || {};
+    return {
+      lang,
+      name: (pack && pack.name) || meta.name || lang,
+      shortName: (pack && pack.shortName) || meta.shortName || lang,
+      sample: meta.sample || '',
+      isSample: Boolean(pack && pack.isSample),
+      chapterIds: pack ? turnCoverage(scenarios, pack) : scenarios.chapters.slice().sort((a, b) => a.order - b.order).map((c) => c.id),
+    };
   }
 
   function buildPhotoMap(scenarios, packs) {
@@ -87,9 +117,14 @@
       availablePacks = KNOWN_LANGS.filter((l) => inline.packs[l]).map((l) => describe(l, inline.packs[l], scenarios));
     } else {
       scenarios = await fetchJSON('scenarios.json');
-      try { pack = await fetchPack(want); } catch { chosen = DEFAULT_LANG; pack = await fetchJSON(`packs/${DEFAULT_LANG}.json`); }
-      const others = await Promise.all(KNOWN_LANGS.map((l) => (l === chosen ? Promise.resolve(pack) : fetchPack(l).catch(() => null))));
-      availablePacks = KNOWN_LANGS.map((l, i) => (others[i] ? describe(l, others[i], scenarios) : null)).filter(Boolean);
+      try {
+        pack = await fetchPack(want);
+      } catch {
+        chosen = DEFAULT_LANG;
+        pack = await fetchJSON(`packs/${DEFAULT_LANG}.json`);
+      }
+      // Lazy catalog: list all 13 languages without downloading 12 unused JSON files on boot!
+      availablePacks = KNOWN_LANGS.map((l) => describe(l, l === chosen ? pack : null, scenarios));
     }
     if (window.GAME_RULES && typeof window.GAME_RULES.setScenarios === 'function') window.GAME_RULES.setScenarios(scenarios);
     try { localStorage.setItem('streetTalk.lang', chosen); } catch { /* storage blocked */ }
@@ -97,5 +132,5 @@
     return { lang: chosen, scenarios, pack, availablePacks, photoMap };
   }
 
-  window.StreetTalkData = { KNOWN_LANGS, DEFAULT_LANG, load, resolveToken, resolveTokens, turnCoverage, pickLang };
+  window.StreetTalkData = { KNOWN_LANGS, CATALOG, DEFAULT_LANG, load, resolveToken, resolveTokens, turnCoverage, pickLang };
 })();
