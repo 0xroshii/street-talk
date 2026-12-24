@@ -5,6 +5,9 @@
 A context-first beginner conversational language game built to teach vocabulary inside realistic 2–4 line everyday conversations — never isolated single-word flashcards.
 
 ## 13 Included Languages (All 8 Chapters · 32 Conversations · 89 Turns Each)
+
+Mandarin also has two HSK 1 (HSK 3.0, Level 1) chapters: **School, Class & Work Routine** and **Everyday Small Talk & Polite Replies**, 24 more turns.
+
 | Language | Direct Link | Script Style |
 | --- | --- | --- |
 | **Mandarin Chinese** | https://0xroshii.github.io/street-talk/?lang=zh-CN | Tone-colored Pinyin first · Hanzi toggle + `zh-CN` voice |
@@ -22,7 +25,7 @@ A context-first beginner conversational language game built to teach vocabulary 
 | **English** | https://0xroshii.github.io/street-talk/?lang=en-US | Everyday beginner English (ESL) + `en-US` voice |
 
 ## Features
-- **Learn in Real Conversations:** 8 progressive chapters spanning greetings, ordering food & drinks, prices & paying, directions, time & plans, family/pets/likes, everyday survival, and a mistake-weighted mixed Boss chapter (**1,157 total interactive turns across 13 languages**).
+- **Learn in Real Conversations:** 8 progressive chapters spanning greetings, ordering food & drinks, prices & paying, directions, time & plans, family/pets/likes, everyday survival, and a mistake-weighted mixed Boss chapter (**1,181 total interactive turns across 13 languages**).
 - **Adaptive 3-Step Ladder:** Progresses smoothly from contextual reply picks and fill-in-the-blank sentences to full-sentence chunk building, with an optional **Immersion Mode** (hide English translations).
 - **Tap-Any-Word Breakdown:** Tap any word in a dialogue bubble for meaning, pronunciation hooks, grammar watch-outs, native script reveal, and replay audio (`1.0×` normal + `0.65×` slow chunked).
 - **Modular Real-Photo Word Cues:** Optional curated `384×384` WebP real photographs for newly introduced concrete nouns (`Settings → Word photos` or `enableWordPhotos: false` in `config.js`). Zero emojis.

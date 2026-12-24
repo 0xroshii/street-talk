@@ -80,6 +80,16 @@
       "title": "Real-World Mixed Conversations",
       "subtitle": "Boss chapter: longer chats that bring back your weak spots",
       "patternHint": "Greet · Order · Pay · Chat · Survive"
+    },
+    "ch9_hsk1_school_work": {
+      "title": "School, Class & Work Routine",
+      "subtitle": "School levels, Mandarin lessons, commuting and shifts",
+      "patternHint": "Shàngxué · Shàngkè · Xiàbān"
+    },
+    "ch10_hsk1_daily_talk": {
+      "title": "Everyday Small Talk & Polite Replies",
+      "subtitle": "Weather, questions, food and checking on a friend",
+      "patternHint": "Qǐngwèn · Tiānqì · Méi shì"
     }
   },
   "scenes": {
@@ -306,6 +316,62 @@
       "partnerName": "Mei",
       "partnerRole": "Bartender",
       "context": "A quiet evening at the hotel bar."
+    },
+    "ch9_s1": {
+      "title": "School Gate",
+      "setting": "Primary School Gate",
+      "partnerName": "Xiao Chen",
+      "partnerRole": "Classmate",
+      "context": "You meet a classmate at the school gate."
+    },
+    "ch9_s2": {
+      "title": "Language Classroom",
+      "setting": "Language School",
+      "partnerName": "Xiao Lin",
+      "partnerRole": "Classmate",
+      "context": "You sit beside a new classmate before the lesson."
+    },
+    "ch9_s3": {
+      "title": "The Class Bell",
+      "setting": "Classroom",
+      "partnerName": "Xiao Lin",
+      "partnerRole": "Classmate",
+      "context": "The bell is about to ring."
+    },
+    "ch9_s4": {
+      "title": "After Work Dinner",
+      "setting": "Office Street",
+      "partnerName": "Kaiwen",
+      "partnerRole": "Coworker",
+      "context": "Your coworker catches up with you outside the office."
+    },
+    "ch10_s1": {
+      "title": "Quick Phone Call",
+      "setting": "Phone Call",
+      "partnerName": "Xiao Jia",
+      "partnerRole": "Friend",
+      "context": "A friend calls to check in and make plans."
+    },
+    "ch10_s2": {
+      "title": "Asking Around",
+      "setting": "Street Corner",
+      "partnerName": "Mei",
+      "partnerRole": "Neighbor",
+      "context": "You are looking for a friend near the shops."
+    },
+    "ch10_s3": {
+      "title": "At the Noodle Shop",
+      "setting": "Noodle Shop",
+      "partnerName": "A Fang",
+      "partnerRole": "Server",
+      "context": "You ask about dinner at a small noodle shop."
+    },
+    "ch10_s4": {
+      "title": "Checking In",
+      "setting": "Clinic and Street",
+      "partnerName": "Xiao Chen",
+      "partnerRole": "Friend",
+      "context": "A friend checks on you after you miss class."
     }
   },
   "mistakeTags": {
@@ -442,8 +508,8 @@
       "tip": "left / right / straight"
     },
     "ditie": {
-      "label": "Dìtiě vs chūzūchē",
-      "tip": "subway vs taxi"
+      "label": "Dìtiě / dǎchē / gōngjiāochē",
+      "tip": "subway / get a taxi / bus"
     },
     "zaoshang_hao": {
       "label": "Zǎoshang hǎo",
@@ -528,6 +594,102 @@
     "bai_vs_bei": {
       "label": "Yì bǎi vs yì bēi",
       "tip": "hundred vs one cup"
+    },
+    "hsk1_shangxue": {
+      "label": "shàngxué (go to school)",
+      "tip": "Shàngxué means going to school; shàngkè means attending class."
+    },
+    "hsk1_xiaoxue": {
+      "label": "xiǎoxué (primary school)",
+      "tip": "Xiǎoxué is primary school; xiǎo means small."
+    },
+    "hsk1_zhongxue": {
+      "label": "zhōngxué (middle / secondary school)",
+      "tip": "Zhōngxué is middle or secondary school; zhōng means middle."
+    },
+    "hsk1_hanyu": {
+      "label": "Hànyǔ (Mandarin Chinese language)",
+      "tip": "Hànyǔ names the Chinese language; the first syllable has fourth tone."
+    },
+    "hsk1_zhongwen": {
+      "label": "Zhōngwén (Chinese (written or spoken))",
+      "tip": "Zhōngwén can refer to written Chinese as well as the language."
+    },
+    "hsk1_zi": {
+      "label": "zì (written character)",
+      "tip": "Zì means a written character; it has a falling fourth tone."
+    },
+    "hsk1_shangke": {
+      "label": "shàngkè (start class / attend class)",
+      "tip": "Shàngkè means class starts or you attend class."
+    },
+    "hsk1_ke_class": {
+      "label": "kè (class / lesson)",
+      "tip": "Use shàng plus a subject plus kè for having a class."
+    },
+    "hsk1_xiake": {
+      "label": "xiàkè (class ends)",
+      "tip": "Xiàkè means class is over; compare shàngkè."
+    },
+    "hsk1_shangban": {
+      "label": "shàngbān (go to work / start work)",
+      "tip": "Shàngbān is going to work or starting your shift."
+    },
+    "hsk1_xiaban": {
+      "label": "xiàbān (get off work)",
+      "tip": "Xiàbān means finishing work, not finishing a class."
+    },
+    "hsk1_che": {
+      "label": "chē (car / vehicle)",
+      "tip": "Chē means vehicle; zuò chē means ride in a vehicle."
+    },
+    "hsk1_zenmeyang": {
+      "label": "zěnmeyàng (how is it / how about)",
+      "tip": "Zěnmeyàng asks how someone or something is doing."
+    },
+    "hsk1_tianqi": {
+      "label": "tiānqì (weather)",
+      "tip": "Tiānqì means weather; zěnmeyàng asks how it is."
+    },
+    "hsk1_ge_song": {
+      "label": "gē (song)",
+      "tip": "Gē means song; tīng gē means listen to music."
+    },
+    "hsk1_shei": {
+      "label": "shéi (who)",
+      "tip": "Shéi asks who; jiào introduces a name."
+    },
+    "hsk1_jiao": {
+      "label": "jiào (to be called)",
+      "tip": "Jiào means to be called; no shì is needed."
+    },
+    "hsk1_dian": {
+      "label": "diàn (shop / store)",
+      "tip": "Qǐngwèn politely starts a question; diàn is a shop."
+    },
+    "hsk1_miantiaor": {
+      "label": "miàntiáor (noodles (with erhua))",
+      "tip": "Miàntiáor ends in an r sound; yì wǎn is one bowl."
+    },
+    "hsk1_dongxi": {
+      "label": "dōngxi (thing / stuff)",
+      "tip": "Dōngxi is a thing or stuff; chī fàn can mean eat a meal."
+    },
+    "hsk1_meishi": {
+      "label": "méishì (it is okay / no problem)",
+      "tip": "Méi shì is a casual no worries; méi guānxi also replies to an apology."
+    },
+    "hsk1_shi_matter": {
+      "label": "shì (matter / affair)",
+      "tip": "Shì means matter; shēngbìng means becoming ill."
+    },
+    "hsk1_guo": {
+      "label": "guó (country)",
+      "tip": "Guó means country; Zhōngguó is China."
+    },
+    "hsk1_bing_illness": {
+      "label": "bìng (illness / sick)",
+      "tip": "Bìng means illness; shēngbìng means to fall ill."
     }
   },
   "lexicon": {
@@ -1893,21 +2055,6 @@
       "photoId": "coffee",
       "watchOut": null
     },
-    "bing": {
-      "display": "bīng",
-      "native": "冰",
-      "ttsText": "冰",
-      "english": "ice",
-      "hook": "bing",
-      "syllables": [
-        {
-          "s": "bīng",
-          "t": 1
-        }
-      ],
-      "photoId": "ice",
-      "watchOut": null
-    },
     "mifan": {
       "display": "mǐfàn",
       "native": "米饭",
@@ -2716,6 +2863,120 @@
         }
       ],
       "photoId": "subway",
+      "watchOut": null
+    },
+    "che": {
+      "display": "chē",
+      "native": "车",
+      "ttsText": "车",
+      "english": "car / vehicle",
+      "hook": "chuh",
+      "syllables": [
+        {
+          "s": "chē",
+          "t": 1
+        }
+      ],
+      "photoId": "car",
+      "watchOut": "chē is the everyday word for car; qìchē is a little more formal."
+    },
+    "kaiche": {
+      "display": "kāichē",
+      "native": "开车",
+      "ttsText": "开车",
+      "english": "drive (a car)",
+      "hook": "kai-chuh",
+      "syllables": [
+        {
+          "s": "kāi",
+          "t": 1
+        },
+        {
+          "s": "chē",
+          "t": 1
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "dache": {
+      "display": "dǎchē",
+      "native": "打车",
+      "ttsText": "打车",
+      "english": "take a taxi",
+      "hook": "dah-chuh",
+      "syllables": [
+        {
+          "s": "dǎ",
+          "t": 3
+        },
+        {
+          "s": "chē",
+          "t": 1
+        }
+      ],
+      "photoId": "taxi",
+      "watchOut": "dǎchē = get a taxi (the action); chūzūchē = the taxi itself."
+    },
+    "huoche": {
+      "display": "huǒchē",
+      "native": "火车",
+      "ttsText": "火车",
+      "english": "train",
+      "hook": "hwoh-chuh",
+      "syllables": [
+        {
+          "s": "huǒ",
+          "t": 3
+        },
+        {
+          "s": "chē",
+          "t": 1
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "chezhan": {
+      "display": "chēzhàn",
+      "native": "车站",
+      "ttsText": "车站",
+      "english": "station / stop",
+      "hook": "chuh-jahn",
+      "syllables": [
+        {
+          "s": "chē",
+          "t": 1
+        },
+        {
+          "s": "zhàn",
+          "t": 4
+        }
+      ],
+      "photoId": null,
+      "watchOut": null
+    },
+    "gongjiaoche": {
+      "display": "gōngjiāochē",
+      "native": "公交车",
+      "ttsText": "公交车",
+      "english": "bus",
+      "hook": "gong-jyow-chuh",
+      "syllables": [
+        {
+          "s": "gōng",
+          "t": 1
+        },
+        {
+          "s": "jiāo",
+          "t": 1
+        },
+        {
+          "s": "chē",
+          "t": 1
+        }
+      ],
+      "photoId": null,
       "watchOut": null
     },
     "zhan": {
@@ -4003,6 +4264,438 @@
       ],
       "photoId": null,
       "watchOut": null
+    },
+    "dongxi": {
+      "display": "dōngxi",
+      "native": "东西",
+      "ttsText": "东西",
+      "english": "thing / stuff",
+      "hook": "dong-shee",
+      "syllables": [
+        {
+          "s": "dōng",
+          "t": 1
+        },
+        {
+          "s": "xi",
+          "t": 0
+        }
+      ],
+      "photoId": null
+    },
+    "ge_song": {
+      "display": "gē",
+      "native": "歌",
+      "ttsText": "歌",
+      "english": "song",
+      "hook": "guh",
+      "syllables": [
+        {
+          "s": "gē",
+          "t": 1
+        }
+      ],
+      "photoId": null
+    },
+    "guo": {
+      "display": "guó",
+      "native": "国",
+      "ttsText": "国",
+      "english": "country",
+      "hook": "gwoh",
+      "syllables": [
+        {
+          "s": "guó",
+          "t": 2
+        }
+      ],
+      "photoId": null
+    },
+    "hanyu": {
+      "display": "Hànyǔ",
+      "native": "汉语",
+      "ttsText": "汉语",
+      "english": "Mandarin Chinese language",
+      "hook": "han-yoo",
+      "syllables": [
+        {
+          "s": "Hàn",
+          "t": 4
+        },
+        {
+          "s": "yǔ",
+          "t": 3
+        }
+      ],
+      "photoId": null
+    },
+    "ke_class": {
+      "display": "kè",
+      "native": "课",
+      "ttsText": "课",
+      "english": "class / lesson",
+      "hook": "kuh",
+      "syllables": [
+        {
+          "s": "kè",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "meishi": {
+      "display": "méishì",
+      "native": "没事",
+      "ttsText": "没事",
+      "english": "it is okay / no problem",
+      "hook": "may-shrr",
+      "syllables": [
+        {
+          "s": "méi",
+          "t": 2
+        },
+        {
+          "s": "shì",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "miantiaor": {
+      "display": "miàntiáor",
+      "native": "面条儿",
+      "ttsText": "面条儿",
+      "english": "noodles (with erhua)",
+      "hook": "myen-tyaor",
+      "syllables": [
+        {
+          "s": "miàn",
+          "t": 4
+        },
+        {
+          "s": "tiáor",
+          "t": 2
+        }
+      ],
+      "photoId": "noodles"
+    },
+    "nihao": {
+      "display": "nǐ hǎo",
+      "native": "你好",
+      "ttsText": "你好",
+      "english": "hello",
+      "hook": "nee how",
+      "syllables": [
+        {
+          "s": "nǐ",
+          "t": 3
+        },
+        {
+          "s": "hǎo",
+          "t": 3
+        }
+      ],
+      "photoId": null
+    },
+    "qingwen": {
+      "display": "qǐngwèn",
+      "native": "请问",
+      "ttsText": "请问",
+      "english": "excuse me, may I ask",
+      "hook": "ching-wen",
+      "syllables": [
+        {
+          "s": "qǐng",
+          "t": 3
+        },
+        {
+          "s": "wèn",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "shangban": {
+      "display": "shàngbān",
+      "native": "上班",
+      "ttsText": "上班",
+      "english": "go to work / start work",
+      "hook": "shahng-bahn",
+      "syllables": [
+        {
+          "s": "shàng",
+          "t": 4
+        },
+        {
+          "s": "bān",
+          "t": 1
+        }
+      ],
+      "photoId": null
+    },
+    "shangke": {
+      "display": "shàngkè",
+      "native": "上课",
+      "ttsText": "上课",
+      "english": "start class / attend class",
+      "hook": "shahng-kuh",
+      "syllables": [
+        {
+          "s": "shàng",
+          "t": 4
+        },
+        {
+          "s": "kè",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "shangxue": {
+      "display": "shàngxué",
+      "native": "上学",
+      "ttsText": "上学",
+      "english": "go to school",
+      "hook": "shahng-shweh",
+      "syllables": [
+        {
+          "s": "shàng",
+          "t": 4
+        },
+        {
+          "s": "xué",
+          "t": 2
+        }
+      ],
+      "photoId": null
+    },
+    "shei": {
+      "display": "shéi",
+      "native": "谁",
+      "ttsText": "谁",
+      "english": "who",
+      "hook": "shay",
+      "syllables": [
+        {
+          "s": "shéi",
+          "t": 2
+        }
+      ],
+      "photoId": null
+    },
+    "shi_matter": {
+      "display": "shì",
+      "native": "事",
+      "ttsText": "事",
+      "english": "matter / affair",
+      "hook": "shrr",
+      "syllables": [
+        {
+          "s": "shì",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "tianqi": {
+      "display": "tiānqì",
+      "native": "天气",
+      "ttsText": "天气",
+      "english": "weather",
+      "hook": "tyen-chee",
+      "syllables": [
+        {
+          "s": "tiān",
+          "t": 1
+        },
+        {
+          "s": "qì",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "xiaban": {
+      "display": "xiàbān",
+      "native": "下班",
+      "ttsText": "下班",
+      "english": "get off work",
+      "hook": "shyah-bahn",
+      "syllables": [
+        {
+          "s": "xià",
+          "t": 4
+        },
+        {
+          "s": "bān",
+          "t": 1
+        }
+      ],
+      "photoId": null
+    },
+    "xiake": {
+      "display": "xiàkè",
+      "native": "下课",
+      "ttsText": "下课",
+      "english": "class ends",
+      "hook": "shyah-kuh",
+      "syllables": [
+        {
+          "s": "xià",
+          "t": 4
+        },
+        {
+          "s": "kè",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "xiaoxue": {
+      "display": "xiǎoxué",
+      "native": "小学",
+      "ttsText": "小学",
+      "english": "primary school",
+      "hook": "shyao-shweh",
+      "syllables": [
+        {
+          "s": "xiǎo",
+          "t": 3
+        },
+        {
+          "s": "xué",
+          "t": 2
+        }
+      ],
+      "photoId": null
+    },
+    "zenmeyang": {
+      "display": "zěnmeyàng",
+      "native": "怎么样",
+      "ttsText": "怎么样",
+      "english": "how is it / how about",
+      "hook": "dzun-muh-yahng",
+      "syllables": [
+        {
+          "s": "zěn",
+          "t": 3
+        },
+        {
+          "s": "me",
+          "t": 0
+        },
+        {
+          "s": "yàng",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "zhongwen": {
+      "display": "Zhōngwén",
+      "native": "中文",
+      "ttsText": "中文",
+      "english": "Chinese (written or spoken)",
+      "hook": "jong-wen",
+      "syllables": [
+        {
+          "s": "Zhōng",
+          "t": 1
+        },
+        {
+          "s": "wén",
+          "t": 2
+        }
+      ],
+      "photoId": null
+    },
+    "zhongxue": {
+      "display": "zhōngxué",
+      "native": "中学",
+      "ttsText": "中学",
+      "english": "middle / secondary school",
+      "hook": "jong-shweh",
+      "syllables": [
+        {
+          "s": "zhōng",
+          "t": 1
+        },
+        {
+          "s": "xué",
+          "t": 2
+        }
+      ],
+      "photoId": null
+    },
+    "zi": {
+      "display": "zì",
+      "native": "字",
+      "ttsText": "字",
+      "english": "written character",
+      "hook": "dzuh",
+      "syllables": [
+        {
+          "s": "zì",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "xue": {
+      "display": "xué",
+      "native": "学",
+      "ttsText": "学",
+      "english": "study / learn",
+      "hook": "shweh",
+      "syllables": [
+        {
+          "s": "xué",
+          "t": 2
+        }
+      ],
+      "photoId": null
+    },
+    "bing_illness": {
+      "display": "bìng",
+      "native": "病",
+      "ttsText": "病",
+      "english": "illness / sick",
+      "hook": "bing",
+      "syllables": [
+        {
+          "s": "bìng",
+          "t": 4
+        }
+      ],
+      "photoId": null
+    },
+    "bing": {
+      "display": "bīng",
+      "native": "冰",
+      "ttsText": "冰",
+      "english": "ice",
+      "hook": "bing",
+      "syllables": [
+        {
+          "s": "bīng",
+          "t": 1
+        }
+      ],
+      "photoId": "ice"
+    },
+    "dian_shop": {
+      "display": "diàn",
+      "native": "店",
+      "ttsText": "店",
+      "english": "shop / store",
+      "hook": "dyen",
+      "syllables": [
+        {
+          "s": "diàn",
+          "t": 4
+        }
+      ],
+      "photoId": null
     }
   },
   "turns": {
@@ -6518,12 +7211,12 @@
           ]
         },
         "opt_c": {
-          "display": "mótuōchē",
-          "native": "摩托车",
-          "ttsText": "摩托车",
-          "english": "motorcycle",
+          "display": "huǒchē",
+          "native": "火车",
+          "ttsText": "火车",
+          "english": "train",
           "tokens": [
-            "motuoche"
+            "huoche"
           ]
         }
       },
@@ -6641,15 +7334,15 @@
           ]
         },
         "opt_c": {
-          "display": "Dìtiě zhàn duōshao qián?",
-          "native": "地铁站多少钱？",
-          "ttsText": "地铁站多少钱？",
-          "english": "How much is the subway station?",
+          "display": "Huǒchē zhàn zài nǎlǐ?",
+          "native": "火车站在哪里？",
+          "ttsText": "火车站在哪里？",
+          "english": "Where is the train station?",
           "tokens": [
-            "ditie",
+            "huoche",
             "zhan",
-            "duoshao",
-            "qian"
+            "zai_at",
+            "nali"
           ]
         },
         "opt_d": {
@@ -6799,12 +7492,12 @@
           ]
         },
         "opt_b": {
-          "display": "qìchē",
-          "native": "汽车",
-          "ttsText": "汽车",
+          "display": "chē",
+          "native": "车",
+          "ttsText": "车",
           "english": "car",
           "tokens": [
-            "qiche"
+            "che"
           ]
         },
         "opt_c": {
@@ -6883,15 +7576,14 @@
           ]
         },
         "opt_d": {
-          "display": "Wǒ yào qù qìyóu.",
-          "native": "我要去汽油。",
-          "ttsText": "我要去汽油。",
-          "english": "I want to go gasoline.",
+          "display": "Chēzhàn zài nǎlǐ?",
+          "native": "车站在哪里？",
+          "ttsText": "车站在哪里？",
+          "english": "Where is the station?",
           "tokens": [
-            "wo",
-            "yao",
-            "qu",
-            "qiyou"
+            "chezhan",
+            "zai_at",
+            "nali"
           ]
         }
       },
@@ -6968,16 +7660,19 @@
     },
     "ch4_s4_t1": {
       "partnerLine": {
-        "display": "Wǒmen zuò dìtiě háishi chūzūchē?",
-        "native": "我们坐地铁还是出租车？",
-        "ttsText": "我们坐地铁还是出租车？",
-        "english": "Should we take the subway or a taxi?",
+        "display": "Wǒ bù kāichē. Wǒmen zuò dìtiě háishi dǎchē?",
+        "native": "我不开车。我们坐地铁还是打车？",
+        "ttsText": "我不开车。我们坐地铁还是打车？",
+        "english": "I'm not driving. Should we take the subway or get a taxi?",
         "tokens": [
+          "wo",
+          "bu",
+          "kaiche",
           "women",
           "zuo_ride",
           "ditie",
           "haishi",
-          "chuzuche"
+          "dache"
         ]
       },
       "promptEnglish": "Suggest the subway: it's cheap.",
@@ -7038,13 +7733,13 @@
           ]
         },
         "opt_d": {
-          "display": "Zuò fēijī ba.",
-          "native": "坐飞机吧。",
-          "ttsText": "坐飞机吧。",
-          "english": "Let's take a plane.",
+          "display": "Zuò gōngjiāochē ba.",
+          "native": "坐公交车吧。",
+          "ttsText": "坐公交车吧。",
+          "english": "Let's take the bus.",
           "tokens": [
             "zuo_ride",
-            "feiji",
+            "gongjiaoche",
             "ba_particle"
           ]
         }
@@ -10671,6 +11366,1379 @@
           ]
         }
       }
+    },
+    "ch9_s1_t1": {
+      "partnerLine": {
+        "display": "Nǐ hǎo! Nǐ qù nǎlǐ?",
+        "native": "你好！你去哪里？",
+        "ttsText": "你好！你去哪里？",
+        "english": "Hello! Where are you going?",
+        "tokens": [
+          "nihao",
+          "nali"
+        ]
+      },
+      "promptEnglish": "I am going to school.",
+      "targetLine": {
+        "display": "Wǒ qù shàngxué.",
+        "native": "我去上学。",
+        "ttsText": "我去上学。",
+        "english": "I am going to school.",
+        "tokens": [
+          "wo",
+          "qu",
+          "shangxue"
+        ],
+        "coaching": "Shàngxué means going to school; shàngkè means attending class."
+      },
+      "gapTemplate": {
+        "before": "wǒ qù ",
+        "after": ".",
+        "nativeBefore": "我去",
+        "nativeAfter": "。",
+        "beforeTokens": [
+          "wo",
+          "qu"
+        ],
+        "afterTokens": []
+      },
+      "options": {
+        "opt_a": {
+          "display": "shàngxué",
+          "native": "上学",
+          "ttsText": "上学",
+          "english": "go to school",
+          "tokens": [
+            "shangxue"
+          ]
+        },
+        "opt_b": {
+          "display": "xièxie",
+          "native": "谢谢",
+          "ttsText": "谢谢",
+          "english": "thank you",
+          "tokens": [
+            "xiexie"
+          ]
+        },
+        "opt_c": {
+          "display": "zàijiàn",
+          "native": "再见",
+          "ttsText": "再见",
+          "english": "goodbye",
+          "tokens": [
+            "zaijian"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s1_t2": {
+      "partnerLine": {
+        "display": "Nǐ dìdi zài nǎlǐ shàngxué?",
+        "native": "你弟弟在哪里上学？",
+        "ttsText": "你弟弟在哪里上学？",
+        "english": "Where does your younger brother go to school?",
+        "tokens": [
+          "nali",
+          "shangxue"
+        ]
+      },
+      "promptEnglish": "He goes to primary school.",
+      "targetLine": {
+        "display": "Tā zài xiǎoxué shàngxué.",
+        "native": "他在小学上学。",
+        "ttsText": "他在小学上学。",
+        "english": "He goes to primary school.",
+        "tokens": [
+          "xiaoxue",
+          "shangxue"
+        ],
+        "coaching": "Xiǎoxué is primary school; xiǎo means small."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Tā zài xiǎoxué shàngxué.",
+          "native": "他在小学上学。",
+          "ttsText": "他在小学上学。",
+          "english": "He goes to primary school.",
+          "tokens": [
+            "xiaoxue",
+            "shangxue"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s1_t3": {
+      "partnerLine": {
+        "display": "Nǐ jiějie ne?",
+        "native": "你姐姐呢？",
+        "ttsText": "你姐姐呢？",
+        "english": "And your older sister?",
+        "tokens": [
+          "ni",
+          "ne"
+        ]
+      },
+      "promptEnglish": "She goes to secondary school.",
+      "targetLine": {
+        "display": "Tā zài zhōngxué shàngxué.",
+        "native": "她在中学上学。",
+        "ttsText": "她在中学上学。",
+        "english": "She goes to secondary school.",
+        "tokens": [
+          "zhongxue",
+          "shangxue"
+        ],
+        "coaching": "Zhōngxué is middle or secondary school; zhōng means middle."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Tā zài zhōngxué shàngxué.",
+          "native": "她在中学上学。",
+          "ttsText": "她在中学上学。",
+          "english": "She goes to secondary school.",
+          "tokens": [
+            "zhongxue",
+            "shangxue"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s2_t1": {
+      "partnerLine": {
+        "display": "Nǐ xué shénme?",
+        "native": "你学什么？",
+        "ttsText": "你学什么？",
+        "english": "What are you studying?",
+        "tokens": [
+          "shenme"
+        ]
+      },
+      "promptEnglish": "I study Mandarin Chinese.",
+      "targetLine": {
+        "display": "Wǒ xué Hànyǔ.",
+        "native": "我学汉语。",
+        "ttsText": "我学汉语。",
+        "english": "I study Mandarin Chinese.",
+        "tokens": [
+          "wo",
+          "xue",
+          "hanyu"
+        ],
+        "coaching": "Hànyǔ names the Chinese language; the first syllable has fourth tone."
+      },
+      "gapTemplate": null,
+      "options": null,
+      "chunks": {
+        "c1": {
+          "display": "Wǒ",
+          "native": "我",
+          "ttsText": "我",
+          "english": "I",
+          "tokens": [
+            "wo"
+          ]
+        },
+        "c2": {
+          "display": "xué",
+          "native": "学",
+          "ttsText": "学",
+          "english": "study",
+          "tokens": [
+            "xue"
+          ]
+        },
+        "c3": {
+          "display": "Hànyǔ.",
+          "native": "汉语。",
+          "ttsText": "汉语。",
+          "english": "Mandarin",
+          "tokens": [
+            "hanyu"
+          ]
+        }
+      }
+    },
+    "ch9_s2_t2": {
+      "partnerLine": {
+        "display": "Nǐ huì dú Zhōngwén ma?",
+        "native": "你会读中文吗？",
+        "ttsText": "你会读中文吗？",
+        "english": "Can you read Chinese?",
+        "tokens": [
+          "zhongwen"
+        ]
+      },
+      "promptEnglish": "I can read a little Chinese.",
+      "targetLine": {
+        "display": "Wǒ huì dú yìdiǎn Zhōngwén.",
+        "native": "我会读一点中文。",
+        "ttsText": "我会读一点中文。",
+        "english": "I can read a little Chinese.",
+        "tokens": [
+          "yidian",
+          "zhongwen"
+        ],
+        "coaching": "Zhōngwén can refer to written Chinese as well as the language."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ huì dú yìdiǎn Zhōngwén.",
+          "native": "我会读一点中文。",
+          "ttsText": "我会读一点中文。",
+          "english": "I can read a little Chinese.",
+          "tokens": [
+            "yidian",
+            "zhongwen"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s2_t3": {
+      "partnerLine": {
+        "display": "Zhège zì nǐ rènshi ma?",
+        "native": "这个字你认识吗？",
+        "ttsText": "这个字你认识吗？",
+        "english": "Do you recognize this character?",
+        "tokens": [
+          "zhege",
+          "zi",
+          "renshi"
+        ]
+      },
+      "promptEnglish": "I recognize this character.",
+      "targetLine": {
+        "display": "Wǒ rènshi zhège zì.",
+        "native": "我认识这个字。",
+        "ttsText": "我认识这个字。",
+        "english": "I recognize this character.",
+        "tokens": [
+          "renshi",
+          "zhege",
+          "zi"
+        ],
+        "coaching": "Zì means a written character; it has a falling fourth tone."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ rènshi zhège zì.",
+          "native": "我认识这个字。",
+          "ttsText": "我认识这个字。",
+          "english": "I recognize this character.",
+          "tokens": [
+            "renshi",
+            "zhege",
+            "zi"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s3_t1": {
+      "partnerLine": {
+        "display": "Xiànzài zuò shénme?",
+        "native": "现在做什么？",
+        "ttsText": "现在做什么？",
+        "english": "What do we do now?",
+        "tokens": [
+          "xianzai",
+          "shenme"
+        ]
+      },
+      "promptEnglish": "Class is starting now.",
+      "targetLine": {
+        "display": "Xiànzài shàngkè.",
+        "native": "现在上课。",
+        "ttsText": "现在上课。",
+        "english": "Class is starting now.",
+        "tokens": [
+          "xianzai",
+          "shangke"
+        ],
+        "coaching": "Shàngkè means class starts or you attend class."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Xiànzài shàngkè.",
+          "native": "现在上课。",
+          "ttsText": "现在上课。",
+          "english": "Class is starting now.",
+          "tokens": [
+            "xianzai",
+            "shangke"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s3_t2": {
+      "partnerLine": {
+        "display": "Jīntiān shàng shénme kè?",
+        "native": "今天上什么课？",
+        "ttsText": "今天上什么课？",
+        "english": "What class do we have today?",
+        "tokens": [
+          "jintian",
+          "shenme",
+          "ke_class"
+        ]
+      },
+      "promptEnglish": "We have Mandarin class today.",
+      "targetLine": {
+        "display": "Jīntiān shàng Hànyǔ kè.",
+        "native": "今天上汉语课。",
+        "ttsText": "今天上汉语课。",
+        "english": "We have Mandarin class today.",
+        "tokens": [
+          "jintian",
+          "hanyu",
+          "ke_class"
+        ],
+        "coaching": "Use shàng plus a subject plus kè for having a class."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Jīntiān shàng Hànyǔ kè.",
+          "native": "今天上汉语课。",
+          "ttsText": "今天上汉语课。",
+          "english": "We have Mandarin class today.",
+          "tokens": [
+            "jintian",
+            "hanyu",
+            "ke_class"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s3_t3": {
+      "partnerLine": {
+        "display": "Kè jiéshù le ma?",
+        "native": "课结束了吗？",
+        "ttsText": "课结束了吗？",
+        "english": "Has class finished?",
+        "tokens": [
+          "ke_class",
+          "le",
+          "ma"
+        ]
+      },
+      "promptEnglish": "Yes, class is over now.",
+      "targetLine": {
+        "display": "Duì, xiànzài xiàkè le.",
+        "native": "对，现在下课了。",
+        "ttsText": "对，现在下课了。",
+        "english": "Yes, class is over now.",
+        "tokens": [
+          "xianzai",
+          "xiake"
+        ],
+        "coaching": "Xiàkè means class is over; compare shàngkè."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Duì, xiànzài xiàkè le.",
+          "native": "对，现在下课了。",
+          "ttsText": "对，现在下课了。",
+          "english": "Yes, class is over now.",
+          "tokens": [
+            "xianzai",
+            "xiake"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s4_t1": {
+      "partnerLine": {
+        "display": "Nǐ jǐ diǎn shàngbān?",
+        "native": "你几点上班？",
+        "ttsText": "你几点上班？",
+        "english": "What time do you start work?",
+        "tokens": [
+          "shangban"
+        ]
+      },
+      "promptEnglish": "I start work at eight.",
+      "targetLine": {
+        "display": "Wǒ bā diǎn shàngbān.",
+        "native": "我八点上班。",
+        "ttsText": "我八点上班。",
+        "english": "I start work at eight.",
+        "tokens": [
+          "shangban"
+        ],
+        "coaching": "Shàngbān is going to work or starting your shift."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ bā diǎn shàngbān.",
+          "native": "我八点上班。",
+          "ttsText": "我八点上班。",
+          "english": "I start work at eight.",
+          "tokens": [
+            "shangban"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s4_t2": {
+      "partnerLine": {
+        "display": "Nǐ xiàbān le ma?",
+        "native": "你下班了吗？",
+        "ttsText": "你下班了吗？",
+        "english": "Are you off work?",
+        "tokens": [
+          "xiaban"
+        ]
+      },
+      "promptEnglish": "Yes, I am off work.",
+      "targetLine": {
+        "display": "Duì, wǒ xiàbān le.",
+        "native": "对，我下班了。",
+        "ttsText": "对，我下班了。",
+        "english": "Yes, I am off work.",
+        "tokens": [
+          "xiaban"
+        ],
+        "coaching": "Xiàbān means finishing work, not finishing a class."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Duì, wǒ xiàbān le.",
+          "native": "对，我下班了。",
+          "ttsText": "对，我下班了。",
+          "english": "Yes, I am off work.",
+          "tokens": [
+            "xiaban"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch9_s4_t3": {
+      "partnerLine": {
+        "display": "Wǒmen zěnme qù chī fàn?",
+        "native": "我们怎么去吃饭？",
+        "ttsText": "我们怎么去吃饭？",
+        "english": "How shall we go for dinner?",
+        "tokens": [
+          "women",
+          "zenme"
+        ]
+      },
+      "promptEnglish": "Let us take a car to dinner.",
+      "targetLine": {
+        "display": "Wǒmen zuò chē qù chī fàn.",
+        "native": "我们坐车去吃饭。",
+        "ttsText": "我们坐车去吃饭。",
+        "english": "Let us take a car to dinner.",
+        "tokens": [
+          "women",
+          "che"
+        ],
+        "coaching": "Chē means vehicle; zuò chē means ride in a vehicle."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒmen zuò chē qù chī fàn.",
+          "native": "我们坐车去吃饭。",
+          "ttsText": "我们坐车去吃饭。",
+          "english": "Let us take a car to dinner.",
+          "tokens": [
+            "women",
+            "che"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s1_t1": {
+      "partnerLine": {
+        "display": "Wèi, nǐ hǎo! Nǐ jīntiān zěnmeyàng?",
+        "native": "喂，你好！你今天怎么样？",
+        "ttsText": "喂，你好！你今天怎么样？",
+        "english": "Hello! How are you today?",
+        "tokens": [
+          "nihao",
+          "jintian",
+          "zenmeyang"
+        ]
+      },
+      "promptEnglish": "I am well, thanks!",
+      "targetLine": {
+        "display": "Wǒ hěn hǎo, xièxie!",
+        "native": "我很好，谢谢！",
+        "ttsText": "我很好，谢谢！",
+        "english": "I am well, thanks!",
+        "tokens": [
+          "xiexie"
+        ],
+        "coaching": "Zěnmeyàng asks how someone or something is doing."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ hěn hǎo, xièxie!",
+          "native": "我很好，谢谢！",
+          "ttsText": "我很好，谢谢！",
+          "english": "I am well, thanks!",
+          "tokens": [
+            "xiexie"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s1_t2": {
+      "partnerLine": {
+        "display": "Jīntiān tiānqì zěnmeyàng?",
+        "native": "今天天气怎么样？",
+        "ttsText": "今天天气怎么样？",
+        "english": "How is the weather today?",
+        "tokens": [
+          "jintian",
+          "tianqi",
+          "zenmeyang"
+        ]
+      },
+      "promptEnglish": "The weather is nice today.",
+      "targetLine": {
+        "display": "Jīntiān tiānqì hěn hǎo.",
+        "native": "今天天气很好。",
+        "ttsText": "今天天气很好。",
+        "english": "The weather is nice today.",
+        "tokens": [
+          "jintian",
+          "tianqi",
+          "hen",
+          "hao"
+        ],
+        "coaching": "Tiānqì means weather; zěnmeyàng asks how it is."
+      },
+      "gapTemplate": {
+        "before": "jīntiān ",
+        "after": " hěn hǎo.",
+        "nativeBefore": "今天",
+        "nativeAfter": "很好。",
+        "beforeTokens": [
+          "jintian"
+        ],
+        "afterTokens": [
+          "hen",
+          "hao"
+        ]
+      },
+      "options": {
+        "opt_a": {
+          "display": "tiānqì",
+          "native": "天气",
+          "ttsText": "天气",
+          "english": "weather",
+          "tokens": [
+            "tianqi"
+          ]
+        },
+        "opt_b": {
+          "display": "xièxie",
+          "native": "谢谢",
+          "ttsText": "谢谢",
+          "english": "thank you",
+          "tokens": [
+            "xiexie"
+          ]
+        },
+        "opt_c": {
+          "display": "zàijiàn",
+          "native": "再见",
+          "ttsText": "再见",
+          "english": "goodbye",
+          "tokens": [
+            "zaijian"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s1_t3": {
+      "partnerLine": {
+        "display": "Nǐ yào tīng shénme gē?",
+        "native": "你要听什么歌？",
+        "ttsText": "你要听什么歌？",
+        "english": "What song do you want to hear?",
+        "tokens": [
+          "shenme",
+          "ge_song"
+        ]
+      },
+      "promptEnglish": "I want to hear a Chinese song.",
+      "targetLine": {
+        "display": "Wǒ yào tīng Zhōngwén gē.",
+        "native": "我要听中文歌。",
+        "ttsText": "我要听中文歌。",
+        "english": "I want to hear a Chinese song.",
+        "tokens": [
+          "zhongwen",
+          "ge_song"
+        ],
+        "coaching": "Gē means song; tīng gē means listen to music."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ yào tīng Zhōngwén gē.",
+          "native": "我要听中文歌。",
+          "ttsText": "我要听中文歌。",
+          "english": "I want to hear a Chinese song.",
+          "tokens": [
+            "zhongwen",
+            "ge_song"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s2_t1": {
+      "partnerLine": {
+        "display": "Nǐ zài zhǎo shéi?",
+        "native": "你在找谁？",
+        "ttsText": "你在找谁？",
+        "english": "Who are you looking for?",
+        "tokens": [
+          "shei"
+        ]
+      },
+      "promptEnglish": "I am looking for someone named Xiao Chen.",
+      "targetLine": {
+        "display": "Wǒ zài zhǎo jiào Xiǎo Chén de rén.",
+        "native": "我在找叫小陈的人。",
+        "ttsText": "我在找叫小陈的人。",
+        "english": "I am looking for someone named Xiao Chen.",
+        "tokens": [
+          "xiao_chen"
+        ],
+        "coaching": "Shéi asks who; jiào introduces a name."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ zài zhǎo jiào Xiǎo Chén de rén.",
+          "native": "我在找叫小陈的人。",
+          "ttsText": "我在找叫小陈的人。",
+          "english": "I am looking for someone named Xiao Chen.",
+          "tokens": [
+            "xiao_chen"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s2_t2": {
+      "partnerLine": {
+        "display": "Nǐ zhǎo de rén jiào shénme míngzi?",
+        "native": "你找的人叫什么名字？",
+        "ttsText": "你找的人叫什么名字？",
+        "english": "What is the name of the person you seek?",
+        "tokens": [
+          "jiao",
+          "shenme",
+          "mingzi"
+        ]
+      },
+      "promptEnglish": "His name is Xiao Chen.",
+      "targetLine": {
+        "display": "Tā jiào Xiǎo Chén.",
+        "native": "他叫小陈。",
+        "ttsText": "他叫小陈。",
+        "english": "His name is Xiao Chen.",
+        "tokens": [
+          "jiao",
+          "xiao_chen"
+        ],
+        "coaching": "Jiào means to be called; no shì is needed."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Tā jiào Xiǎo Chén.",
+          "native": "他叫小陈。",
+          "ttsText": "他叫小陈。",
+          "english": "His name is Xiao Chen.",
+          "tokens": [
+            "jiao",
+            "xiao_chen"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s2_t3": {
+      "partnerLine": {
+        "display": "Qǐngwèn, nǐ yǒu shénme wèntí?",
+        "native": "请问，你有什么问题？",
+        "ttsText": "请问，你有什么问题？",
+        "english": "Excuse me, what is your question?",
+        "tokens": [
+          "qingwen",
+          "shenme",
+          "wenti"
+        ]
+      },
+      "promptEnglish": "Excuse me, where is that shop?",
+      "targetLine": {
+        "display": "Qǐngwèn, nà jiā diàn zài nǎlǐ?",
+        "native": "请问，那家店在哪里？",
+        "ttsText": "请问，那家店在哪里？",
+        "english": "Excuse me, where is that shop?",
+        "tokens": [
+          "qingwen",
+          "dian_shop",
+          "nali"
+        ],
+        "coaching": "Qǐngwèn politely starts a question; diàn is a shop."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Qǐngwèn, nà jiā diàn zài nǎlǐ?",
+          "native": "请问，那家店在哪里？",
+          "ttsText": "请问，那家店在哪里？",
+          "english": "Excuse me, where is that shop?",
+          "tokens": [
+            "qingwen",
+            "dian_shop",
+            "nali"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s3_t1": {
+      "partnerLine": {
+        "display": "Nǐ yào chī shénme?",
+        "native": "你要吃什么？",
+        "ttsText": "你要吃什么？",
+        "english": "What would you like to eat?",
+        "tokens": [
+          "shenme"
+        ]
+      },
+      "promptEnglish": "Please give me a bowl of noodles.",
+      "targetLine": {
+        "display": "Qǐng gěi wǒ yì wǎn miàntiáor.",
+        "native": "请给我一碗面条儿。",
+        "ttsText": "请给我一碗面条儿。",
+        "english": "Please give me a bowl of noodles.",
+        "tokens": [
+          "qing",
+          "wan",
+          "miantiaor"
+        ],
+        "coaching": "Miàntiáor ends in an r sound; yì wǎn is one bowl."
+      },
+      "gapTemplate": null,
+      "options": null,
+      "chunks": {
+        "c1": {
+          "display": "Qǐng gěi wǒ",
+          "native": "请给我",
+          "ttsText": "请给我",
+          "english": "please give me",
+          "tokens": [
+            "qing"
+          ]
+        },
+        "c2": {
+          "display": "yì wǎn",
+          "native": "一碗",
+          "ttsText": "一碗",
+          "english": "a bowl",
+          "tokens": [
+            "wan"
+          ]
+        },
+        "c3": {
+          "display": "miàntiáor.",
+          "native": "面条儿。",
+          "ttsText": "面条儿。",
+          "english": "noodles",
+          "tokens": [
+            "miantiaor"
+          ]
+        }
+      }
+    },
+    "ch10_s3_t2": {
+      "partnerLine": {
+        "display": "Nǐ hái yào bié de dōngxi ma?",
+        "native": "你还要别的东西吗？",
+        "ttsText": "你还要别的东西吗？",
+        "english": "Would you like anything else?",
+        "tokens": [
+          "biede",
+          "dongxi"
+        ]
+      },
+      "promptEnglish": "No more, I am eating dinner.",
+      "targetLine": {
+        "display": "Bú yào le, wǒ chī fàn.",
+        "native": "不要了，我吃饭。",
+        "ttsText": "不要了，我吃饭。",
+        "english": "No more, I am eating dinner.",
+        "tokens": [
+          "bu2",
+          "yao",
+          "le",
+          "wo",
+          "chi",
+          "fan"
+        ],
+        "coaching": "Dōngxi is a thing or stuff; chī fàn can mean eat a meal."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Bú yào le, wǒ chī fàn.",
+          "native": "不要了，我吃饭。",
+          "ttsText": "不要了，我吃饭。",
+          "english": "No more, I am eating dinner.",
+          "tokens": [
+            "bu2",
+            "yao",
+            "le",
+            "wo",
+            "chi",
+            "fan"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s3_t3": {
+      "partnerLine": {
+        "display": "Duìbuqǐ, wǒ názǒu le nǐ de bēizi.",
+        "native": "对不起，我拿走了你的杯子。",
+        "ttsText": "对不起，我拿走了你的杯子。",
+        "english": "Sorry, I took your cup.",
+        "tokens": [
+          "duibuqi"
+        ]
+      },
+      "promptEnglish": "It is okay, no problem.",
+      "targetLine": {
+        "display": "Méi shì, méi guānxi.",
+        "native": "没事，没关系。",
+        "ttsText": "没事，没关系。",
+        "english": "It is okay, no problem.",
+        "tokens": [
+          "meishi",
+          "mei_guanxi"
+        ],
+        "coaching": "Méi shì is a casual no worries; méi guānxi also replies to an apology."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Méi shì, méi guānxi.",
+          "native": "没事，没关系。",
+          "ttsText": "没事，没关系。",
+          "english": "It is okay, no problem.",
+          "tokens": [
+            "meishi",
+            "mei_guanxi"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s4_t1": {
+      "partnerLine": {
+        "display": "Nǐ jīntiān méi shàngkè, yǒu shénme shì ma?",
+        "native": "你今天没上课，有什么事吗？",
+        "ttsText": "你今天没上课，有什么事吗？",
+        "english": "You missed class today; is something wrong?",
+        "tokens": [
+          "jintian",
+          "shangke",
+          "shenme",
+          "shi_matter"
+        ]
+      },
+      "promptEnglish": "I am sick, but I am okay.",
+      "targetLine": {
+        "display": "Wǒ shēngbìng le, dàn méi shì.",
+        "native": "我生病了，但没事。",
+        "ttsText": "我生病了，但没事。",
+        "english": "I am sick, but I am okay.",
+        "tokens": [
+          "shengbing",
+          "meishi"
+        ],
+        "coaching": "Shì means matter; shēngbìng means becoming ill."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ shēngbìng le, dàn méi shì.",
+          "native": "我生病了，但没事。",
+          "ttsText": "我生病了，但没事。",
+          "english": "I am sick, but I am okay.",
+          "tokens": [
+            "shengbing",
+            "meishi"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s4_t2": {
+      "partnerLine": {
+        "display": "Nǐ shēntǐ zěnmeyàng?",
+        "native": "你身体怎么样？",
+        "ttsText": "你身体怎么样？",
+        "english": "How are you feeling?",
+        "tokens": [
+          "zenmeyang"
+        ]
+      },
+      "promptEnglish": "My illness is a little better.",
+      "targetLine": {
+        "display": "Wǒ de bìng hǎo yìdiǎn le.",
+        "native": "我的病好一点了。",
+        "ttsText": "我的病好一点了。",
+        "english": "My illness is a little better.",
+        "tokens": [
+          "bing_illness",
+          "yidian"
+        ],
+        "coaching": "Bìng means illness; shēngbìng means to fall ill."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ de bìng hǎo yìdiǎn le.",
+          "native": "我的病好一点了。",
+          "ttsText": "我的病好一点了。",
+          "english": "My illness is a little better.",
+          "tokens": [
+            "bing_illness",
+            "yidian"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
+    },
+    "ch10_s4_t3": {
+      "partnerLine": {
+        "display": "Nǐ shì nǎ guó rén?",
+        "native": "你是哪国人？",
+        "ttsText": "你是哪国人？",
+        "english": "Which country are you from?",
+        "tokens": [
+          "guo"
+        ]
+      },
+      "promptEnglish": "I am Chinese. Goodbye!",
+      "targetLine": {
+        "display": "Wǒ shì Zhōngguó rén. Zàijiàn!",
+        "native": "我是中国人。再见！",
+        "ttsText": "我是中国人。再见！",
+        "english": "I am Chinese. Goodbye!",
+        "tokens": [
+          "zhongguo_ren",
+          "zaijian"
+        ],
+        "coaching": "Guó means country; Zhōngguó is China."
+      },
+      "gapTemplate": null,
+      "options": {
+        "opt_a": {
+          "display": "Wǒ shì Zhōngguó rén. Zàijiàn!",
+          "native": "我是中国人。再见！",
+          "ttsText": "我是中国人。再见！",
+          "english": "I am Chinese. Goodbye!",
+          "tokens": [
+            "zhongguo_ren",
+            "zaijian"
+          ]
+        },
+        "opt_b": {
+          "display": "Duìbuqǐ.",
+          "native": "对不起。",
+          "ttsText": "对不起。",
+          "english": "Sorry.",
+          "tokens": [
+            "duibuqi"
+          ]
+        },
+        "opt_c": {
+          "display": "Xièxie.",
+          "native": "谢谢。",
+          "ttsText": "谢谢。",
+          "english": "Thank you.",
+          "tokens": [
+            "xiexie"
+          ]
+        }
+      },
+      "chunks": null
     }
   }
 }

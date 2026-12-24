@@ -88,6 +88,30 @@
         "ch8_s3",
         "ch8_s4"
       ]
+    },
+    {
+      "id": "ch9_hsk1_school_work",
+      "order": 9,
+      "icon": "desk",
+      "packLang": "zh-CN",
+      "sceneIds": [
+        "ch9_s1",
+        "ch9_s2",
+        "ch9_s3",
+        "ch9_s4"
+      ]
+    },
+    {
+      "id": "ch10_hsk1_daily_talk",
+      "order": 10,
+      "icon": "wave",
+      "packLang": "zh-CN",
+      "sceneIds": [
+        "ch10_s1",
+        "ch10_s2",
+        "ch10_s3",
+        "ch10_s4"
+      ]
     }
   ],
   "scenes": [
@@ -1598,6 +1622,356 @@
             "c2",
             "c3"
           ]
+        }
+      ]
+    },
+    {
+      "id": "ch9_s1",
+      "chapterId": "ch9_hsk1_school_work",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.classmate",
+      "turns": [
+        {
+          "id": "ch9_s1_t1",
+          "mode": "gap_fill",
+          "mistakeTag": "hsk1_shangxue",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch9_s1_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_xiaoxue",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch9_s1_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_zhongxue",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch9_s2",
+      "chapterId": "ch9_hsk1_school_work",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.classmate",
+      "turns": [
+        {
+          "id": "ch9_s2_t1",
+          "mode": "chunk_build",
+          "mistakeTag": "hsk1_hanyu",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        },
+        {
+          "id": "ch9_s2_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_zhongwen",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch9_s2_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_zi",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch9_s3",
+      "chapterId": "ch9_hsk1_school_work",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.classmate",
+      "turns": [
+        {
+          "id": "ch9_s3_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_shangke",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch9_s3_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_ke_class",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch9_s3_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_xiake",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch9_s4",
+      "chapterId": "ch9_hsk1_school_work",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.coworker",
+      "turns": [
+        {
+          "id": "ch9_s4_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_shangban",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch9_s4_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_xiaban",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch9_s4_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_che",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch10_s1",
+      "chapterId": "ch10_hsk1_daily_talk",
+      "settingIcon": "desk",
+      "partnerRoleKey": "role.friend",
+      "turns": [
+        {
+          "id": "ch10_s1_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_zenmeyang",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch10_s1_t2",
+          "mode": "gap_fill",
+          "mistakeTag": "hsk1_tianqi",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch10_s1_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_ge_song",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch10_s2",
+      "chapterId": "ch10_hsk1_daily_talk",
+      "settingIcon": "park",
+      "partnerRoleKey": "role.neighbor",
+      "turns": [
+        {
+          "id": "ch10_s2_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_shei",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch10_s2_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_jiao",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch10_s2_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_dian",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch10_s3",
+      "chapterId": "ch10_hsk1_daily_talk",
+      "settingIcon": "stall",
+      "partnerRoleKey": "role.server",
+      "turns": [
+        {
+          "id": "ch10_s3_t1",
+          "mode": "chunk_build",
+          "mistakeTag": "hsk1_miantiaor",
+          "newPhotoIds": [],
+          "chunkIds": [
+            "c1",
+            "c2",
+            "c3"
+          ]
+        },
+        {
+          "id": "ch10_s3_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_dongxi",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch10_s3_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_meishi",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        }
+      ]
+    },
+    {
+      "id": "ch10_s4",
+      "chapterId": "ch10_hsk1_daily_talk",
+      "settingIcon": "medkit",
+      "partnerRoleKey": "role.friend",
+      "turns": [
+        {
+          "id": "ch10_s4_t1",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_shi_matter",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch10_s4_t2",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_bing_illness",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
+        },
+        {
+          "id": "ch10_s4_t3",
+          "mode": "reply_pick",
+          "mistakeTag": "hsk1_guo",
+          "newPhotoIds": [],
+          "optionIds": [
+            "opt_a",
+            "opt_b",
+            "opt_c"
+          ],
+          "correctOptionId": "opt_a"
         }
       ]
     }
