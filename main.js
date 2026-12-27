@@ -64,6 +64,41 @@
       ($('i-' + name) ? esc(name) : 'chat') + '"/></svg>';
   };
   const num = n => String(n).padStart(2, '0');
+  const chapterArt = {
+    ch1_hellos: 'ch01', ch2_ordering: 'ch02', ch3_prices: 'ch03',
+    ch4_directions: 'ch04', ch5_time: 'ch05', ch6_likes_pets: 'ch06',
+    ch7_survival: 'ch07', ch8_boss: 'ch08', ch9_hsk1_school_work: 'ch09',
+    ch10_hsk1_daily_talk: 'ch10'
+  };
+  const mandarinPartners = {
+    'Lin': { portrait: 'lin', scenes: ['ch1_s1', 'ch3_s2', 'ch5_s1'] },
+    'Auntie Wang': { portrait: 'wang', scenes: ['ch1_s2', 'ch5_s4'] },
+    'Xiao Jia': { portrait: 'jia', scenes: ['ch4_s4', 'ch5_s2', 'ch8_s2', 'ch10_s1'] },
+    'Liu Shifu': { portrait: 'liu', scenes: ['ch4_s1', 'ch8_s3'] }
+  };
+  function artwork(path, size) {
+    // Offline snapshots can supply data URLs keyed by the full relative asset path.
+    const src = window.__STREET_TALK_ART__?.[path] || path;
+    return '<img class="art" alt="" width="' + size + '" height="' + size +
+      '" src="' + esc(src) + '">';
+  }
+  // Removing failed decorative art restores the SVG or the plain name pill.
+  for (const container of [$('chapterGrid'), $('conversationFeed')]) {
+    container.addEventListener('error', event => {
+      if (event.target.matches('img.art')) event.target.remove();
+    }, true);
+  }
+  function emblem(chapter) {
+    const key = chapterArt[chapter.id];
+    const image = key ? artwork('assets/art/chapters/' + key + '.webp', 50) : '';
+    return image + icon(chapter.id === 'ch10_hsk1_daily_talk' ? 'replies' : chapter.icon);
+  }
+  function partnerPortrait(sceneId, name) {
+    if (data.lang !== 'zh-CN' || pack.lang !== 'zh-CN') return '';
+    const partner = mandarinPartners[name];
+    if (!partner?.scenes?.includes(sceneId)) return '';
+    return artwork('assets/art/portraits/zh-CN/' + partner.portrait + '.webp', 26);
+  }
   const tokenFor = id => loader.resolveToken(pack, id);
   const translation = line => !settings.immersion && line.english ?
     '<span class="translation">' + esc(line.english) + '</span>' : '';
@@ -175,7 +210,7 @@
       const complete = record.completedChapters.includes(c.id);
       return '<button class="chapter" data-chapter-id="' + esc(c.id) +
         '" aria-pressed="' + (selected === c.id) + '">' +
-        '<span class="emblem">' + icon(c.icon) + '</span><span class="chapterText">' +
+        '<span class="emblem">' + emblem(c) + '</span><span class="chapterText">' +
         '<span class="row"><span class="eyebrow">Chapter ' + num(c.order) +
         (complete ? icon('check') : '') + '</span>' + stars(record.bestStars[c.id] || 0) +
         '</span><strong>' + esc(ch.title) + '</strong><span class="preview">' +
@@ -191,6 +226,7 @@
   }
   function resetView() {
     audio?.stop();
+    $('conversationFeed').replaceChildren();
     photos()?.clear();
     $('wordPopover').close();
     lastFrame = null;
@@ -307,23 +343,25 @@
       side + '" data-slow="' + slow + '" aria-label="' + label + '" title="' + label + '">' +
       (slow ? '0.65×' : icon('sound') + '1.0×') + '</button>';
   }
-  function bubble(id, partner, scene) {
+  function bubble(id, partner, partnerLabel) {
     const side = partner ? 'partnerLine' : 'targetLine';
     const line = pack.turns[id]?.[side];
     if (!line) return '';
     return '<article class="bubble' + (partner ? '' : ' mine') + '"><div class="row">' +
-      '<span class="pill">' + esc(partner ? scene.partnerName || scene.partnerRole : 'You') +
+      '<span class="pill">' + (partner ? partnerLabel : 'You') +
       '</span>' + replayButton(id, side, false) + replayButton(id, side, true) + '</div>' +
       '<div class="speech">' + lineText(line, true) + '</div></article>';
   }
   function drawFeed(s, scene) {
     const cur = s.current;
+    const partnerLabel = partnerPortrait(cur.sceneId, scene.partnerName) +
+      esc(scene.partnerName || scene.partnerRole);
     const transcript = (cur.transcript || []).filter(item =>
       item.sceneId === cur.sceneId && item.turnId !== cur.turnId);
-    let html = transcript.map(item => bubble(item.turnId, true, scene) +
-      (item.completed ? bubble(item.turnId, false, scene) : '')).join('');
-    html += bubble(cur.turnId, true, scene);
-    if (s.subphase === 'feedback') html += bubble(cur.turnId, false, scene);
+    let html = transcript.map(item => bubble(item.turnId, true, partnerLabel) +
+      (item.completed ? bubble(item.turnId, false) : '')).join('');
+    html += bubble(cur.turnId, true, partnerLabel);
+    if (s.subphase === 'feedback') html += bubble(cur.turnId, false);
     $('conversationFeed').innerHTML = html;
   }
 

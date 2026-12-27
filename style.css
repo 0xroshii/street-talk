@@ -128,13 +128,17 @@ h2 { font-size: 29px; }
   border-radius: 15px; background: #d7ebe1; color: #235e50;
 }
 .emblem .icon { width: 27px; height: 27px; stroke-width: 1.55; }
-.chapter:nth-child(2) .emblem { background: #f9e5d8; color: #a44e2d; }
-.chapter:nth-child(3) .emblem { background: #f8edcc; color: #946219; }
-.chapter:nth-child(4) .emblem { background: #dfebf6; color: #315f87; }
-.chapter:nth-child(5) .emblem { background: #e8e4f6; color: #62528d; }
-.chapter:nth-child(6) .emblem { background: #f7e2e6; color: #96465b; }
-.chapter:nth-child(7) .emblem { background: #dceeea; color: #2d6967; }
-.chapter:nth-child(8) .emblem { background: #f7e9cb; color: #8c5e21; }
+.emblem .art { width: 100%; height: 100%; border-radius: inherit; }
+.emblem .art + .icon { display: none; }
+[data-chapter-id="ch2_ordering"] .emblem { background: #f9e5d8; color: #a44e2d; }
+[data-chapter-id="ch3_prices"] .emblem { background: #f8edcc; color: #946219; }
+[data-chapter-id="ch4_directions"] .emblem { background: #dfebf6; color: #315f87; }
+[data-chapter-id="ch5_time"] .emblem { background: #e8e4f6; color: #62528d; }
+[data-chapter-id="ch6_likes_pets"] .emblem { background: #f7e2e6; color: #96465b; }
+[data-chapter-id="ch7_survival"] .emblem { background: #dceeea; color: #2d6967; }
+[data-chapter-id="ch8_boss"] .emblem { background: #f7e9cb; color: #8c5e21; }
+[data-chapter-id="ch9_hsk1_school_work"] .emblem { background: #e7edd5; color: #526332; }
+[data-chapter-id="ch10_hsk1_daily_talk"] .emblem { background: #f6e0d6; color: #944830; }
 [data-theme="dark"] .emblem { filter: brightness(.84); }
 .stars, .stars span { display: inline-flex; gap: 3px; color: color-mix(in srgb, var(--muted) 45%, var(--card)); }
 .stars .icon { width: 14px; height: 14px; stroke-width: 1.65; }
@@ -205,6 +209,7 @@ progress::-moz-progress-bar { background: var(--accent); }
 .bubble.mine { margin-left: auto; border-radius: 20px 5px 20px 20px; background: var(--tint); border-color: color-mix(in srgb, var(--accent) 20%, var(--card)); }
 .bubble .row { gap: 0; }
 .bubble .pill { color: var(--accent); background: var(--tint); margin-right: auto; padding: 3px 9px; }
+.bubble .pill .art { flex: none; border-radius: 50%; margin-left: -6px; }
 .mine .pill { background: var(--card); }
 .replay { color: var(--muted); font-size: 12px; gap: 5px; padding: 0 8px; font-variant-numeric: tabular-nums; }
 .replay:last-child { margin-right: -8px; }
