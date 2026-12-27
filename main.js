@@ -545,8 +545,8 @@
       if (!record.completedChapters.includes(s.chapterId)) record.completedChapters.push(s.chapterId);
       record.bestStars[s.chapterId] = Math.max(record.bestStars[s.chapterId] || 0, count);
       save(progressKey, progress);
-      if (pack.lang === 'zh-CN' && window.parent !== window) {
-        try { window.parent.postMessage({ mandarinDone: 'street-talk' }, '*'); } catch (e) {}
+      if (['zh-CN', 'th-TH', 'el-GR'].includes(pack.lang) && window.parent !== window) {
+        try { window.parent.postMessage({ mandarinDone: 'street-talk', lang: pack.lang }, '*'); } catch (e) {}
       }
     }
     $('endChapter').textContent = pack.chapters[s.chapterId].title;
